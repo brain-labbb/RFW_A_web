@@ -10,7 +10,6 @@ const demos = [
   ['petal_20260825_142319', 'Petal grasp · II'],
   ['robot_soft_grasp_materials_contact_fem_candidate', 'Soft grasp · contact FEM'],
   ['seed_spreader_rpm_comparison-4', 'Seed spreader · RPM comparison'],
-  ['sports_car_scissor_jack', 'Sports car · scissor jack'],
 ];
 const grid = document.querySelector('#simdemo-grid');
 const dialog = document.querySelector('#simdemo-dialog');
