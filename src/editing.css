@@ -1,38 +1,84 @@
-/* Directed-editing 3D workbench */
-.edit3d{border:1px solid var(--line);border-radius:4px;overflow:hidden;margin-top:16px;background:#fff}
+/* Directed editing 3D workbench — CAS-style: viewer + real code, one row per axis. */
+.edit3d{border:1px solid var(--line);border-radius:4px;overflow:hidden;margin-top:16px;background:#fff;--edit-red:#b3261e;--edit-red-soft:#fbeceb}
 .edit3d-guide{display:flex;gap:18px;flex-wrap:wrap;padding:10px 14px;border-bottom:1px solid var(--line);margin:0;background:var(--faint)}
 .edit3d-guide span{font-size:10px;color:var(--muted);display:inline-flex;align-items:center;gap:6px}
 .edit3d-guide i{font-style:normal;display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;border-radius:50%;border:1px solid var(--line);color:var(--accent);font-size:9px}
-.edit3d-objects{display:flex;gap:10px;padding:14px;border-bottom:1px solid var(--line);overflow-x:auto}
-.edit3d-objects button{display:flex;flex-direction:column;align-items:center;gap:6px;border:1px solid var(--line);border-radius:4px;background:#fff;padding:8px;min-width:118px;cursor:pointer}
-.edit3d-objects button img{width:104px;height:74px;object-fit:contain;mix-blend-mode:multiply}
+.edit3d-objects{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;padding:14px;border-bottom:1px solid var(--line)}
+.edit3d-objects button{display:flex;flex-direction:column;align-items:center;gap:6px;border:1px solid var(--line);border-radius:4px;background:#fff;padding:8px;min-width:0;cursor:pointer}
+.edit3d-objects button img{width:100%;max-width:112px;height:74px;object-fit:contain;mix-blend-mode:multiply}
 .edit3d-objects button span{font-size:10px;color:var(--muted);text-align:center;line-height:1.3}
 .edit3d-objects button[aria-selected=true]{border-color:var(--accent);background:var(--accent-soft)}
 .edit3d-objects button[aria-selected=true] span{color:var(--accent)}
-.edit3d-stages{display:grid;grid-template-columns:1fr 1fr;background:var(--faint)}
-.edit3d-stage{padding:15px;display:flex;flex-direction:column;min-width:0;margin:0}
-.edit3d-stage .image-tag{font-size:8px;color:var(--muted)}
-.edit3d-stage .image-tag.accent{color:var(--accent)}
-.edit3d-view{width:100%;aspect-ratio:4/3;margin:9px 0 12px;border:1px solid var(--line);border-radius:3px;background:#f4f4f4;position:relative}
+
+.edit3d-workbench{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+.edit3d-viewer-col{min-width:0;background:var(--faint)}
+.edit3d-stages{display:grid;grid-template-columns:1fr;min-width:0}
+.edit3d-stage{padding:14px;display:flex;flex-direction:column;min-width:0;margin:0;position:relative}
+.edit3d-stage+.edit3d-stage{border-left:1px solid var(--line)}
+.edit3d-stage .image-tag{font-size:8px;color:var(--muted);letter-spacing:.08em}
+.edit3d-stage .image-tag.accent{color:var(--edit-red)}
+.edit3d-view{width:100%;aspect-ratio:5/4;margin:9px 0 10px;border:1px solid var(--line);border-radius:3px;background:#f4f4f4;position:relative;overflow:hidden}
 .edit3d-view canvas{display:block;width:100%;height:100%;outline:none}
+.edit3d-stage.is-busy .edit3d-view::after{content:'loading glb…';position:absolute;right:8px;top:6px;font-family:var(--mono);font-size:8px;color:var(--muted);background:#ffffffdd;padding:2px 6px;border-radius:2px}
+.edit3d-stage.is-busy .edit3d-view{opacity:.75;transition:opacity .15s}
 .edit3d-orbit{position:absolute;right:8px;bottom:6px;font-size:8px;color:var(--muted);opacity:.7;pointer-events:none}
 .edit3d-stage figcaption{font-size:11px;text-align:center;color:var(--ink)}
-.edit3d-controls{border-top:1px solid var(--line);padding:18px 20px;display:grid;gap:12px}
-.edit3d-row{display:flex;gap:12px;align-items:flex-start}
-.edit3d-rowlabel{flex:0 0 52px;padding-top:6px;font-size:9px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.edit3d-controls .pill-tabs button{font-size:11px}
-.edit3d-values{display:flex;gap:5px;flex-wrap:wrap;flex:1;min-width:0}
-.edit3d-values>button,.edit3d-group-buttons>button{font-size:10px;border:1px solid var(--line);border-radius:3px;padding:6px 8px;display:inline-flex;align-items:center;gap:6px;background:#fff;cursor:pointer}
-.edit3d-values button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
-.edit3d-group{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}
-.edit3d-group+.edit3d-group{margin-left:8px;padding-left:8px;border-left:1px dashed var(--line)}
-.edit3d-group-label{font-size:9px;color:var(--muted);letter-spacing:.05em}
-.edit3d-group-buttons{display:inline-flex;gap:5px;flex-wrap:wrap}
-.edit3d-controls .swatch{display:inline-block;width:10px;height:10px;border-radius:2px;border:1px solid var(--line)}
+.edit3d-meta{margin:0;padding:0 14px 12px;font-family:var(--mono);font-size:9px;color:var(--muted);line-height:1.6}
+
+/* Code column */
+.edit3d-codecol{border-left:1px solid var(--line);display:flex;flex-direction:column;min-width:0;background:#22252f;color:#d8dbe6}
+.edit3d-codehead{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid #ffffff1a;font-family:var(--mono);font-size:10px;color:#b9bdcb}
+.edit3d-codefile{color:#ecedf1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.edit3d-codelines{white-space:nowrap;color:#8a90a3}
+.edit3d-codebody{flex:1;position:relative;overflow:auto;padding:8px 0 12px;font-family:var(--mono);font-size:11.5px;line-height:1.62;scrollbar-width:thin;scrollbar-color:#4a5063 transparent}
+.edit3d-codebody .cl{display:flex;gap:8px;padding:0 10px 0 0;white-space:pre}
+.edit3d-codebody .cln{flex:0 0 34px;text-align:right;color:#6b7183;user-select:none}
+.edit3d-codebody .clt{white-space:pre-wrap;word-break:break-word;color:#d8dbe6;min-width:0}
+.edit3d-codebody .cl.hl{background:#e0282e24;box-shadow:inset 2px 0 0 #e0282e}
+.edit3d-codebody .cl.hl .clt{color:#ff9d95;font-weight:500}
+.edit3d-codebody .cl.hl .cln{color:#e0736c}
+.edit3d-codefoot{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 12px;border-top:1px solid #ffffff1a;font-size:9.5px}
+.edit3d-codefoot a{color:#ff9d95;white-space:nowrap}
+.edit3d-codefoot a:hover{text-decoration:underline}
+.edit3d-codefoot span{font-family:var(--mono);font-size:9px;color:#8a90a3;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:right}
+
+/* Knobs (CAS style): one slider per axis, evenly spaced ticks, sitting under the viewer */
+.edit3d-controls{padding:12px 14px 14px;display:grid;gap:12px;border-top:1px solid var(--line);background:#fff}
+.edit3d-row{display:grid;grid-template-columns:100px minmax(0,1fr);column-gap:14px;align-items:center;padding:6px 8px;border-radius:3px}
+.edit3d-row.on{background:var(--faint);box-shadow:inset 2px 0 0 var(--edit-red)}
+.edit3d-knoblabel{min-width:0}
+.edit3d-rowlabel{font-size:9px;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.edit3d-row.on .edit3d-rowlabel{color:var(--ink)}
+.edit3d-knobtrack{display:grid;gap:1px;min-width:0}
+.edit3d-slider{-webkit-appearance:none;appearance:none;width:100%;height:16px;margin:0;background:transparent;cursor:pointer;accent-color:var(--edit-red)}
+.edit3d-slider:focus-visible{outline:2px solid var(--edit-red);outline-offset:2px;border-radius:8px}
+.edit3d-slider::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:#dcdcdc}
+.edit3d-slider::-webkit-slider-thumb{-webkit-appearance:none;width:12px;height:12px;margin-top:-4.5px;border-radius:50%;background:#fff;border:2px solid var(--edit-red);box-shadow:0 1px 2px #0000002e}
+.edit3d-slider::-moz-range-track{height:3px;border-radius:2px;background:#dcdcdc}
+.edit3d-slider::-moz-range-thumb{width:10px;height:10px;border-radius:50%;background:#fff;border:2px solid var(--edit-red);box-shadow:0 1px 2px #0000002e}
+.edit3d-ticks{display:flex;justify-content:space-between;gap:2px;min-width:0}
+.edit3d-ticks button{flex:0 1 auto;min-width:0;font-family:var(--mono);font-size:9.5px;line-height:1.3;padding:2px 3px;border:0;background:none;color:var(--muted);cursor:pointer;display:inline-flex;align-items:center;gap:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.edit3d-ticks button:first-child{padding-left:0}
+.edit3d-ticks button:last-child{padding-right:0}
+.edit3d-ticks button:hover{color:var(--ink)}
+.edit3d-ticks button[aria-pressed=true]{color:var(--edit-red);font-weight:700}
+.edit3d-ticks .swatch{display:inline-block;width:9px;height:9px;border-radius:2px;border:1px solid #0002;flex:none}
+.edit3d-matrow{border-top:1px dashed var(--line);padding-top:10px}
 .edit3d .note{font-size:9px;color:var(--muted);line-height:1.6}
+@media(max-width:980px){
+ .edit3d-workbench{grid-template-columns:minmax(0,1fr)}
+ .edit3d-codecol{border-left:0;border-top:1px solid var(--line)}
+ .edit3d-codebody{max-height:320px}
+ .edit3d-objects{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding:10px}
+ .edit3d-objects button img{height:56px}
+}
 @media(max-width:680px){
  .edit3d-stages{grid-template-columns:1fr}
- .edit3d-objects button{min-width:96px}
- .edit3d-objects button img{width:84px;height:60px}
- .edit3d-rowlabel{flex-basis:44px}
+ .edit3d-stage+.edit3d-stage{border-left:0;border-top:1px solid var(--line)}
+ .edit3d-objects{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .edit3d-objects button img{height:48px}
+ .edit3d-objects button span{font-size:9px}
+ .edit3d-row{grid-template-columns:minmax(0,1fr);row-gap:3px}
+ .edit3d-knoblabel{display:block}
+ .edit3d-ticks button{font-size:8.5px;padding:2px 1px}
 }

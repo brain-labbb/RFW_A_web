@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Prepare directed-editing web assets.
+"""DEPRECATED (v1 dual-view, includes reference GLBs). Superseded by scripts/prepare_editing_grid.py.
+Prepare directed-editing web assets.
 
 Reads the five showcase specs' pipeline outputs from the arti-template
 specific_editing pipeline, compresses every base/variant GLB for the browser
