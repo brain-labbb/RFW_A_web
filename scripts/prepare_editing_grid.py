@@ -152,7 +152,7 @@ SOURCES = {
         "file": "cabinet_doors.py",
         "axes": {
             "component": {
-                "ranges": [[1153, 1159], [1162, 1170]],
+                "ranges": [[1153, 1159]],
                 "markers": {
                     "flush_slab": '"flush_slab": _door_kind_flush_slab_build',
                     "raised_panel": '"raised_panel": _door_kind_raised_panel_build',
@@ -161,12 +161,12 @@ SOURCES = {
                 },
             },
             "count": {
-                "ranges": [[419, 426], [493, 500]],
-                "markers_all": ["rows = _row_layout(door_count"],
+                "ranges": [[167, 176]],
+                "markers_all": ["door_count: int = 2"],
             },
             "size": {
-                "ranges": [[428, 446]],
-                "markers_all": ['width = _clamp(_pick(config.carcass_width_m, 0.98), 0.66, 1.50)'],
+                "ranges": [[167, 176]],
+                "markers_all": ["carcass_width_m: float | None = None"],
             },
         },
     },
@@ -174,7 +174,7 @@ SOURCES = {
         "file": "Fence_Cascade_fences_MORE_THAN_1.py",
         "axes": {
             "component": {
-                "ranges": [[660, 684]],
+                "ranges": [[664, 670]],
                 "markers": {
                     "picket_tubular": 'r.panel_style == "picket_tubular"',
                     "mesh_infill": 'r.panel_style == "mesh_infill"',
@@ -182,12 +182,12 @@ SOURCES = {
                 },
             },
             "count": {
-                "ranges": [[305, 312], [725, 731]],
-                "markers_all": ["for i in range(1, r.panel_count):"],
+                "ranges": [[182, 190]],
+                "markers_all": ["panel_count: int | None = None"],
             },
             "size": {
-                "ranges": [[299, 322]],
-                "markers_all": ["len_scale = _clamp(cfg.panel_len_scale, 0.90, 1.12)"],
+                "ranges": [[182, 190]],
+                "markers_all": ["panel_len_scale: float = 1.0"],
             },
         },
     },
@@ -195,7 +195,7 @@ SOURCES = {
         "file": "ferris_wheel.py",
         "axes": {
             "component": {
-                "ranges": [[1420, 1437]],
+                "ranges": [[1426, 1432]],
                 "markers": {
                     "box_cabin": '"box_cabin": add_gondola_box_cabin',
                     "open_basket": '"open_basket": add_gondola_open_basket',
@@ -205,12 +205,12 @@ SOURCES = {
                 },
             },
             "count": {
-                "ranges": [[1804, 1826]],
-                "markers_all": ["for i in range(resolved.num_gondolas):"],
+                "ranges": [[258, 270]],
+                "markers_all": ["num_gondolas: int = 16"],
             },
             "size": {
-                "ranges": [[484, 506]],
-                "markers_all": ["rim_radius = max(config.rim_radius, required_radius)"],
+                "ranges": [[258, 270]],
+                "markers_all": ["rim_radius: float | None = None"],
             },
         },
     },
@@ -218,7 +218,7 @@ SOURCES = {
         "file": "Playground_playground_chair_swing_carousel.py",
         "axes": {
             "component": {
-                "ranges": [[896, 907], [943, 950], [1029, 1036]],
+                "ranges": [[901, 901], [944, 946], [1030, 1031]],
                 "markers": {
                     "flat_platform_seat": 'if module == "flat_platform_seat"',
                     "slatted_bucket_rail": 'elif module == "slatted_bucket_rail"',
@@ -226,12 +226,12 @@ SOURCES = {
                 },
             },
             "count": {
-                "ranges": [[251, 267], [601, 604]],
-                "markers_all": ["angles = _seat_angles(r.seat_count)"],
+                "ranges": [[165, 172]],
+                "markers_all": ["seat_count: int = 4"],
             },
             "size": {
-                "ranges": [[251, 274]],
-                "markers_all": ["rad_scale = _clamp(config.seat_radius_scale, 0.85, 1.20)"],
+                "ranges": [[165, 172]],
+                "markers_all": ["seat_radius_scale: float = 1.0"],
             },
         },
     },
@@ -239,7 +239,7 @@ SOURCES = {
         "file": "Sports_Table_football.py",
         "axes": {
             "component": {
-                "ranges": [[1033, 1040], [1042, 1049]],
+                "ranges": [[1033, 1040]],
                 "markers": {
                     "tubular_legs_4": 'r.leg_form == "tubular_legs_4"',
                     "splayed_legs_4": 'r.leg_form == "splayed_legs_4"',
@@ -248,12 +248,12 @@ SOURCES = {
                 },
             },
             "count": {
-                "ranges": [[1042, 1060]],
-                "markers_all": ["for rod_spec in r.rods:"],
+                "ranges": [[380, 389]],
+                "markers_all": ["rod_count: int | None = None"],
             },
             "size": {
-                "ranges": [[448, 472]],
-                "markers_all": ["len_scale = _clamp(cfg.cabinet_length_scale, 0.92, 1.10)"],
+                "ranges": [[380, 389]],
+                "markers_all": ["cabinet_length_scale: float = 1.0"],
             },
         },
     },

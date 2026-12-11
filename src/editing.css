@@ -30,10 +30,11 @@
 .edit3d-codehead{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid #ffffff1a;font-family:var(--mono);font-size:10px;color:#b9bdcb}
 .edit3d-codefile{color:#ecedf1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .edit3d-codelines{white-space:nowrap;color:#8a90a3}
-.edit3d-codebody{flex:1;position:relative;overflow:auto;padding:8px 0 12px;font-family:var(--mono);font-size:11.5px;line-height:1.62;scrollbar-width:thin;scrollbar-color:#4a5063 transparent}
+.edit3d-codebody{flex:1;position:relative;overflow:auto;padding:8px 0 12px;font-family:var(--mono);font-size:12px;line-height:1.7;scrollbar-width:thin;scrollbar-color:#4a5063 transparent}
 .edit3d-codebody .cl{display:flex;gap:8px;padding:0 10px 0 0;white-space:pre}
 .edit3d-codebody .cln{flex:0 0 34px;text-align:right;color:#6b7183;user-select:none}
 .edit3d-codebody .clt{white-space:pre-wrap;word-break:break-word;color:#d8dbe6;min-width:0}
+.edit3d-codebody .cl:not(.hl){opacity:.72}
 .edit3d-codebody .cl.hl{background:#e0282e24;box-shadow:inset 2px 0 0 #e0282e}
 .edit3d-codebody .cl.hl .clt{color:#ff9d95;font-weight:500}
 .edit3d-codebody .cl.hl .cln{color:#e0736c}
