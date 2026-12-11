@@ -159,7 +159,7 @@ function renderControls() {
     .join('');
   const matRow = knobRow({
     kind: 'material',
-    label: 'Finish',
+    label: 'Material',
     stops: o.materials.length,
     value: state.materialIndex,
     active: state.codeAxis === 'material',
@@ -208,7 +208,7 @@ function syncControls() {
     matRow.classList.toggle('on', state.codeAxis === 'material');
     const slider = matRow.querySelector('input[data-slider]');
     slider.value = String(state.materialIndex);
-    slider.setAttribute('aria-valuetext', `Finish = ${o.materials[state.materialIndex].label}`);
+    slider.setAttribute('aria-valuetext', `Material = ${o.materials[state.materialIndex].label}`);
     matRow.querySelectorAll('button[data-mat]').forEach((b) => {
       b.setAttribute('aria-pressed', String(Number(b.dataset.mat) === state.materialIndex));
     });
@@ -270,7 +270,7 @@ function renderCode() {
 
 function materialCode() {
   const mat = object().materials[state.materialIndex];
-  const tag = `finish = "${mat.id}"`;
+  const tag = `material = "${mat.id}"`;
   if (!mat.rules) {
     return {
       file: 'runtime material swap (js)',
@@ -279,14 +279,14 @@ function materialCode() {
       url: null,
       lines: [
         { n: null, t: '// generated GLB keeps its baked materials' },
-        { n: null, t: '// no runtime override for this finish' },
+        { n: null, t: '// no runtime override for this material' },
       ],
       highlight: [],
     };
   }
   const r = mat.rules[0];
   const lines = [
-    "// runtime finish - geometry is untouched",
+    "// runtime material - geometry is untouched",
     `const prefixes = [${r.prefixes.map((p) => `'${p}'`).join(', ')}];`,
     'after.traverse((node) => {',
     '  if (!node.isMesh) return;',
