@@ -152,7 +152,7 @@ SOURCES = {
         "file": "cabinet_doors.py",
         "axes": {
             "component": {
-                "ranges": [[1153, 1159]],
+                "ranges": [[1153, 1159], [1162, 1170]],
                 "markers": {
                     "flush_slab": '"flush_slab": _door_kind_flush_slab_build',
                     "raised_panel": '"raised_panel": _door_kind_raised_panel_build',
@@ -161,11 +161,11 @@ SOURCES = {
                 },
             },
             "count": {
-                "ranges": [[167, 176]],
+                "ranges": [[167, 200], [419, 426]],
                 "markers_all": ["door_count: int = 2"],
             },
             "size": {
-                "ranges": [[167, 176]],
+                "ranges": [[167, 200], [441, 445]],
                 "markers_all": ["carcass_width_m: float | None = None"],
             },
         },
@@ -174,7 +174,7 @@ SOURCES = {
         "file": "Fence_Cascade_fences_MORE_THAN_1.py",
         "axes": {
             "component": {
-                "ranges": [[664, 670]],
+                "ranges": [[661, 675]],
                 "markers": {
                     "picket_tubular": 'r.panel_style == "picket_tubular"',
                     "mesh_infill": 'r.panel_style == "mesh_infill"',
@@ -182,11 +182,11 @@ SOURCES = {
                 },
             },
             "count": {
-                "ranges": [[182, 190]],
+                "ranges": [[182, 195], [725, 731]],
                 "markers_all": ["panel_count: int | None = None"],
             },
             "size": {
-                "ranges": [[182, 190]],
+                "ranges": [[182, 195], [305, 311]],
                 "markers_all": ["panel_len_scale: float = 1.0"],
             },
         },
@@ -195,7 +195,7 @@ SOURCES = {
         "file": "ferris_wheel.py",
         "axes": {
             "component": {
-                "ranges": [[1426, 1432]],
+                "ranges": [[1426, 1432], [1835, 1840]],
                 "markers": {
                     "box_cabin": '"box_cabin": add_gondola_box_cabin',
                     "open_basket": '"open_basket": add_gondola_open_basket',
@@ -205,12 +205,12 @@ SOURCES = {
                 },
             },
             "count": {
-                "ranges": [[258, 270]],
+                "ranges": [[258, 283], [1811, 1817]],
                 "markers_all": ["num_gondolas: int = 16"],
             },
             "size": {
-                "ranges": [[258, 270]],
-                "markers_all": ["rim_radius: float | None = None"],
+                "ranges": [[258, 283], [493, 499]],
+                "markers_all": ["    rim_radius: float | None = None"],
             },
         },
     },
@@ -218,7 +218,7 @@ SOURCES = {
         "file": "Playground_playground_chair_swing_carousel.py",
         "axes": {
             "component": {
-                "ranges": [[901, 901], [944, 946], [1030, 1031]],
+                "ranges": [[896, 902], [944, 946], [1030, 1032]],
                 "markers": {
                     "flat_platform_seat": 'if module == "flat_platform_seat"',
                     "slatted_bucket_rail": 'elif module == "slatted_bucket_rail"',
@@ -226,11 +226,11 @@ SOURCES = {
                 },
             },
             "count": {
-                "ranges": [[165, 172]],
+                "ranges": [[165, 176], [599, 604]],
                 "markers_all": ["seat_count: int = 4"],
             },
             "size": {
-                "ranges": [[165, 172]],
+                "ranges": [[165, 176], [251, 257]],
                 "markers_all": ["seat_radius_scale: float = 1.0"],
             },
         },
@@ -239,7 +239,7 @@ SOURCES = {
         "file": "Sports_Table_football.py",
         "axes": {
             "component": {
-                "ranges": [[1033, 1040]],
+                "ranges": [[1033, 1049]],
                 "markers": {
                     "tubular_legs_4": 'r.leg_form == "tubular_legs_4"',
                     "splayed_legs_4": 'r.leg_form == "splayed_legs_4"',
@@ -248,11 +248,11 @@ SOURCES = {
                 },
             },
             "count": {
-                "ranges": [[380, 389]],
+                "ranges": [[380, 393], [1042, 1049]],
                 "markers_all": ["rod_count: int | None = None"],
             },
             "size": {
-                "ranges": [[380, 389]],
+                "ranges": [[380, 393], [450, 456]],
                 "markers_all": ["cabinet_length_scale: float = 1.0"],
             },
         },

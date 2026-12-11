@@ -905,8 +905,8 @@
      "levels": [
       {
        "start": 1153,
-       "end": 1159,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L1153-L1159",
+       "end": 1170,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L1153-L1170",
        "lines": [
         {
          "n": 1153,
@@ -935,6 +935,46 @@
         {
          "n": 1159,
          "t": "}"
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 1162,
+         "t": "def _new_leaf(model, r: ResolvedConfig, index: int, role: str, mechanism: str):"
+        },
+        {
+         "n": 1163,
+         "t": "    return model.part("
+        },
+        {
+         "n": 1164,
+         "t": "        f\"door_kind__{r.door_kind}__{role}_{index}\","
+        },
+        {
+         "n": 1165,
+         "t": "        meta={"
+        },
+        {
+         "n": 1166,
+         "t": "            \"role\": role,"
+        },
+        {
+         "n": 1167,
+         "t": "            \"slot\": \"door_kind\","
+        },
+        {
+         "n": 1168,
+         "t": "            \"candidate\": r.door_kind,"
+        },
+        {
+         "n": 1169,
+         "t": "            \"index\": index,"
+        },
+        {
+         "n": 1170,
+         "t": "            \"mechanism\": mechanism,"
         }
        ],
        "highlight": [
@@ -943,8 +983,8 @@
       },
       {
        "start": 1153,
-       "end": 1159,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L1153-L1159",
+       "end": 1170,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L1153-L1170",
        "lines": [
         {
          "n": 1153,
@@ -973,6 +1013,46 @@
         {
          "n": 1159,
          "t": "}"
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 1162,
+         "t": "def _new_leaf(model, r: ResolvedConfig, index: int, role: str, mechanism: str):"
+        },
+        {
+         "n": 1163,
+         "t": "    return model.part("
+        },
+        {
+         "n": 1164,
+         "t": "        f\"door_kind__{r.door_kind}__{role}_{index}\","
+        },
+        {
+         "n": 1165,
+         "t": "        meta={"
+        },
+        {
+         "n": 1166,
+         "t": "            \"role\": role,"
+        },
+        {
+         "n": 1167,
+         "t": "            \"slot\": \"door_kind\","
+        },
+        {
+         "n": 1168,
+         "t": "            \"candidate\": r.door_kind,"
+        },
+        {
+         "n": 1169,
+         "t": "            \"index\": index,"
+        },
+        {
+         "n": 1170,
+         "t": "            \"mechanism\": mechanism,"
         }
        ],
        "highlight": [
@@ -981,8 +1061,8 @@
       },
       {
        "start": 1153,
-       "end": 1159,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L1153-L1159",
+       "end": 1170,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L1153-L1170",
        "lines": [
         {
          "n": 1153,
@@ -1011,6 +1091,46 @@
         {
          "n": 1159,
          "t": "}"
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 1162,
+         "t": "def _new_leaf(model, r: ResolvedConfig, index: int, role: str, mechanism: str):"
+        },
+        {
+         "n": 1163,
+         "t": "    return model.part("
+        },
+        {
+         "n": 1164,
+         "t": "        f\"door_kind__{r.door_kind}__{role}_{index}\","
+        },
+        {
+         "n": 1165,
+         "t": "        meta={"
+        },
+        {
+         "n": 1166,
+         "t": "            \"role\": role,"
+        },
+        {
+         "n": 1167,
+         "t": "            \"slot\": \"door_kind\","
+        },
+        {
+         "n": 1168,
+         "t": "            \"candidate\": r.door_kind,"
+        },
+        {
+         "n": 1169,
+         "t": "            \"index\": index,"
+        },
+        {
+         "n": 1170,
+         "t": "            \"mechanism\": mechanism,"
         }
        ],
        "highlight": [
@@ -1019,8 +1139,8 @@
       },
       {
        "start": 1153,
-       "end": 1159,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L1153-L1159",
+       "end": 1170,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L1153-L1170",
        "lines": [
         {
          "n": 1153,
@@ -1049,6 +1169,46 @@
         {
          "n": 1159,
          "t": "}"
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 1162,
+         "t": "def _new_leaf(model, r: ResolvedConfig, index: int, role: str, mechanism: str):"
+        },
+        {
+         "n": 1163,
+         "t": "    return model.part("
+        },
+        {
+         "n": 1164,
+         "t": "        f\"door_kind__{r.door_kind}__{role}_{index}\","
+        },
+        {
+         "n": 1165,
+         "t": "        meta={"
+        },
+        {
+         "n": 1166,
+         "t": "            \"role\": role,"
+        },
+        {
+         "n": 1167,
+         "t": "            \"slot\": \"door_kind\","
+        },
+        {
+         "n": 1168,
+         "t": "            \"candidate\": r.door_kind,"
+        },
+        {
+         "n": 1169,
+         "t": "            \"index\": index,"
+        },
+        {
+         "n": 1170,
+         "t": "            \"mechanism\": mechanism,"
         }
        ],
        "highlight": [
@@ -1064,8 +1224,8 @@
      "levels": [
       {
        "start": 167,
-       "end": 176,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L167-L176",
+       "end": 426,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L167-L426",
        "lines": [
         {
          "n": 167,
@@ -1106,6 +1266,138 @@
         {
          "n": 176,
          "t": "    carcass_width_m: float | None = None"
+        },
+        {
+         "n": 177,
+         "t": "    carcass_depth_m: float | None = None"
+        },
+        {
+         "n": 178,
+         "t": "    carcass_height_m: float | None = None"
+        },
+        {
+         "n": 179,
+         "t": "    rect_side_panel_t_m: float | None = None"
+        },
+        {
+         "n": 180,
+         "t": "    shell_wall_t_m: float | None = None"
+        },
+        {
+         "n": 181,
+         "t": "    front_opening_deg: float | None = None"
+        },
+        {
+         "n": 182,
+         "t": "    taper_top_ratio: float | None = None"
+        },
+        {
+         "n": 183,
+         "t": "    cane_frame_w_m: float | None = None"
+        },
+        {
+         "n": 184,
+         "t": "    curtain_pleat_depth_m: float | None = None"
+        },
+        {
+         "n": 185,
+         "t": "    fret_bar_w_m: float | None = None"
+        },
+        {
+         "n": 186,
+         "t": "    raise_bevel_m: float | None = None"
+        },
+        {
+         "n": 187,
+         "t": "    slab_t_m: float | None = None"
+        },
+        {
+         "n": 188,
+         "t": "    door_swing_rad: float | None = None"
+        },
+        {
+         "n": 189,
+         "t": "    slide_travel_m: float | None = None"
+        },
+        {
+         "n": 190,
+         "t": "    fold_swing_rad: float | None = None"
+        },
+        {
+         "n": 191,
+         "t": "    metal_leg_h_m: float | None = None"
+        },
+        {
+         "n": 192,
+         "t": "    dowel_leg_h_m: float | None = None"
+        },
+        {
+         "n": 193,
+         "t": "    turned_foot_h_m: float | None = None"
+        },
+        {
+         "n": 194,
+         "t": "    plinth_h_m: float | None = None"
+        },
+        {
+         "n": 195,
+         "t": "    toe_kick_h_m: float | None = None"
+        },
+        {
+         "n": 196,
+         "t": "    mount_clearance_m: float | None = None"
+        },
+        {
+         "n": 197,
+         "t": "    shelf_t_m: float | None = None"
+        },
+        {
+         "n": 198,
+         "t": "    edge_band_h_m: float | None = None"
+        },
+        {
+         "n": 199,
+         "t": "    palette: int = 0"
+        },
+        {
+         "n": 200,
+         "t": "    name: str = \"pictureX_0611_Cabinet_with_doors\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 419,
+         "t": "    door_kind = config.door_kind"
+        },
+        {
+         "n": 420,
+         "t": "    mechanism = config.door_mechanism"
+        },
+        {
+         "n": 421,
+         "t": "    support = config.support_base"
+        },
+        {
+         "n": 422,
+         "t": "    fitment = config.interior_fitment"
+        },
+        {
+         "n": 423,
+         "t": ""
+        },
+        {
+         "n": 424,
+         "t": "    door_count = int(_clamp(int(config.door_count), 1, 4))"
+        },
+        {
+         "n": 425,
+         "t": "    shelf_count = int(_clamp(int(config.shelf_count), 1, 3))"
+        },
+        {
+         "n": 426,
+         "t": ""
         }
        ],
        "highlight": [
@@ -1114,8 +1406,8 @@
       },
       {
        "start": 167,
-       "end": 176,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L167-L176",
+       "end": 426,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L167-L426",
        "lines": [
         {
          "n": 167,
@@ -1156,6 +1448,138 @@
         {
          "n": 176,
          "t": "    carcass_width_m: float | None = None"
+        },
+        {
+         "n": 177,
+         "t": "    carcass_depth_m: float | None = None"
+        },
+        {
+         "n": 178,
+         "t": "    carcass_height_m: float | None = None"
+        },
+        {
+         "n": 179,
+         "t": "    rect_side_panel_t_m: float | None = None"
+        },
+        {
+         "n": 180,
+         "t": "    shell_wall_t_m: float | None = None"
+        },
+        {
+         "n": 181,
+         "t": "    front_opening_deg: float | None = None"
+        },
+        {
+         "n": 182,
+         "t": "    taper_top_ratio: float | None = None"
+        },
+        {
+         "n": 183,
+         "t": "    cane_frame_w_m: float | None = None"
+        },
+        {
+         "n": 184,
+         "t": "    curtain_pleat_depth_m: float | None = None"
+        },
+        {
+         "n": 185,
+         "t": "    fret_bar_w_m: float | None = None"
+        },
+        {
+         "n": 186,
+         "t": "    raise_bevel_m: float | None = None"
+        },
+        {
+         "n": 187,
+         "t": "    slab_t_m: float | None = None"
+        },
+        {
+         "n": 188,
+         "t": "    door_swing_rad: float | None = None"
+        },
+        {
+         "n": 189,
+         "t": "    slide_travel_m: float | None = None"
+        },
+        {
+         "n": 190,
+         "t": "    fold_swing_rad: float | None = None"
+        },
+        {
+         "n": 191,
+         "t": "    metal_leg_h_m: float | None = None"
+        },
+        {
+         "n": 192,
+         "t": "    dowel_leg_h_m: float | None = None"
+        },
+        {
+         "n": 193,
+         "t": "    turned_foot_h_m: float | None = None"
+        },
+        {
+         "n": 194,
+         "t": "    plinth_h_m: float | None = None"
+        },
+        {
+         "n": 195,
+         "t": "    toe_kick_h_m: float | None = None"
+        },
+        {
+         "n": 196,
+         "t": "    mount_clearance_m: float | None = None"
+        },
+        {
+         "n": 197,
+         "t": "    shelf_t_m: float | None = None"
+        },
+        {
+         "n": 198,
+         "t": "    edge_band_h_m: float | None = None"
+        },
+        {
+         "n": 199,
+         "t": "    palette: int = 0"
+        },
+        {
+         "n": 200,
+         "t": "    name: str = \"pictureX_0611_Cabinet_with_doors\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 419,
+         "t": "    door_kind = config.door_kind"
+        },
+        {
+         "n": 420,
+         "t": "    mechanism = config.door_mechanism"
+        },
+        {
+         "n": 421,
+         "t": "    support = config.support_base"
+        },
+        {
+         "n": 422,
+         "t": "    fitment = config.interior_fitment"
+        },
+        {
+         "n": 423,
+         "t": ""
+        },
+        {
+         "n": 424,
+         "t": "    door_count = int(_clamp(int(config.door_count), 1, 4))"
+        },
+        {
+         "n": 425,
+         "t": "    shelf_count = int(_clamp(int(config.shelf_count), 1, 3))"
+        },
+        {
+         "n": 426,
+         "t": ""
         }
        ],
        "highlight": [
@@ -1164,8 +1588,8 @@
       },
       {
        "start": 167,
-       "end": 176,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L167-L176",
+       "end": 426,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L167-L426",
        "lines": [
         {
          "n": 167,
@@ -1206,6 +1630,138 @@
         {
          "n": 176,
          "t": "    carcass_width_m: float | None = None"
+        },
+        {
+         "n": 177,
+         "t": "    carcass_depth_m: float | None = None"
+        },
+        {
+         "n": 178,
+         "t": "    carcass_height_m: float | None = None"
+        },
+        {
+         "n": 179,
+         "t": "    rect_side_panel_t_m: float | None = None"
+        },
+        {
+         "n": 180,
+         "t": "    shell_wall_t_m: float | None = None"
+        },
+        {
+         "n": 181,
+         "t": "    front_opening_deg: float | None = None"
+        },
+        {
+         "n": 182,
+         "t": "    taper_top_ratio: float | None = None"
+        },
+        {
+         "n": 183,
+         "t": "    cane_frame_w_m: float | None = None"
+        },
+        {
+         "n": 184,
+         "t": "    curtain_pleat_depth_m: float | None = None"
+        },
+        {
+         "n": 185,
+         "t": "    fret_bar_w_m: float | None = None"
+        },
+        {
+         "n": 186,
+         "t": "    raise_bevel_m: float | None = None"
+        },
+        {
+         "n": 187,
+         "t": "    slab_t_m: float | None = None"
+        },
+        {
+         "n": 188,
+         "t": "    door_swing_rad: float | None = None"
+        },
+        {
+         "n": 189,
+         "t": "    slide_travel_m: float | None = None"
+        },
+        {
+         "n": 190,
+         "t": "    fold_swing_rad: float | None = None"
+        },
+        {
+         "n": 191,
+         "t": "    metal_leg_h_m: float | None = None"
+        },
+        {
+         "n": 192,
+         "t": "    dowel_leg_h_m: float | None = None"
+        },
+        {
+         "n": 193,
+         "t": "    turned_foot_h_m: float | None = None"
+        },
+        {
+         "n": 194,
+         "t": "    plinth_h_m: float | None = None"
+        },
+        {
+         "n": 195,
+         "t": "    toe_kick_h_m: float | None = None"
+        },
+        {
+         "n": 196,
+         "t": "    mount_clearance_m: float | None = None"
+        },
+        {
+         "n": 197,
+         "t": "    shelf_t_m: float | None = None"
+        },
+        {
+         "n": 198,
+         "t": "    edge_band_h_m: float | None = None"
+        },
+        {
+         "n": 199,
+         "t": "    palette: int = 0"
+        },
+        {
+         "n": 200,
+         "t": "    name: str = \"pictureX_0611_Cabinet_with_doors\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 419,
+         "t": "    door_kind = config.door_kind"
+        },
+        {
+         "n": 420,
+         "t": "    mechanism = config.door_mechanism"
+        },
+        {
+         "n": 421,
+         "t": "    support = config.support_base"
+        },
+        {
+         "n": 422,
+         "t": "    fitment = config.interior_fitment"
+        },
+        {
+         "n": 423,
+         "t": ""
+        },
+        {
+         "n": 424,
+         "t": "    door_count = int(_clamp(int(config.door_count), 1, 4))"
+        },
+        {
+         "n": 425,
+         "t": "    shelf_count = int(_clamp(int(config.shelf_count), 1, 3))"
+        },
+        {
+         "n": 426,
+         "t": ""
         }
        ],
        "highlight": [
@@ -1214,8 +1770,8 @@
       },
       {
        "start": 167,
-       "end": 176,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L167-L176",
+       "end": 426,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L167-L426",
        "lines": [
         {
          "n": 167,
@@ -1256,6 +1812,138 @@
         {
          "n": 176,
          "t": "    carcass_width_m: float | None = None"
+        },
+        {
+         "n": 177,
+         "t": "    carcass_depth_m: float | None = None"
+        },
+        {
+         "n": 178,
+         "t": "    carcass_height_m: float | None = None"
+        },
+        {
+         "n": 179,
+         "t": "    rect_side_panel_t_m: float | None = None"
+        },
+        {
+         "n": 180,
+         "t": "    shell_wall_t_m: float | None = None"
+        },
+        {
+         "n": 181,
+         "t": "    front_opening_deg: float | None = None"
+        },
+        {
+         "n": 182,
+         "t": "    taper_top_ratio: float | None = None"
+        },
+        {
+         "n": 183,
+         "t": "    cane_frame_w_m: float | None = None"
+        },
+        {
+         "n": 184,
+         "t": "    curtain_pleat_depth_m: float | None = None"
+        },
+        {
+         "n": 185,
+         "t": "    fret_bar_w_m: float | None = None"
+        },
+        {
+         "n": 186,
+         "t": "    raise_bevel_m: float | None = None"
+        },
+        {
+         "n": 187,
+         "t": "    slab_t_m: float | None = None"
+        },
+        {
+         "n": 188,
+         "t": "    door_swing_rad: float | None = None"
+        },
+        {
+         "n": 189,
+         "t": "    slide_travel_m: float | None = None"
+        },
+        {
+         "n": 190,
+         "t": "    fold_swing_rad: float | None = None"
+        },
+        {
+         "n": 191,
+         "t": "    metal_leg_h_m: float | None = None"
+        },
+        {
+         "n": 192,
+         "t": "    dowel_leg_h_m: float | None = None"
+        },
+        {
+         "n": 193,
+         "t": "    turned_foot_h_m: float | None = None"
+        },
+        {
+         "n": 194,
+         "t": "    plinth_h_m: float | None = None"
+        },
+        {
+         "n": 195,
+         "t": "    toe_kick_h_m: float | None = None"
+        },
+        {
+         "n": 196,
+         "t": "    mount_clearance_m: float | None = None"
+        },
+        {
+         "n": 197,
+         "t": "    shelf_t_m: float | None = None"
+        },
+        {
+         "n": 198,
+         "t": "    edge_band_h_m: float | None = None"
+        },
+        {
+         "n": 199,
+         "t": "    palette: int = 0"
+        },
+        {
+         "n": 200,
+         "t": "    name: str = \"pictureX_0611_Cabinet_with_doors\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 419,
+         "t": "    door_kind = config.door_kind"
+        },
+        {
+         "n": 420,
+         "t": "    mechanism = config.door_mechanism"
+        },
+        {
+         "n": 421,
+         "t": "    support = config.support_base"
+        },
+        {
+         "n": 422,
+         "t": "    fitment = config.interior_fitment"
+        },
+        {
+         "n": 423,
+         "t": ""
+        },
+        {
+         "n": 424,
+         "t": "    door_count = int(_clamp(int(config.door_count), 1, 4))"
+        },
+        {
+         "n": 425,
+         "t": "    shelf_count = int(_clamp(int(config.shelf_count), 1, 3))"
+        },
+        {
+         "n": 426,
+         "t": ""
         }
        ],
        "highlight": [
@@ -1271,8 +1959,8 @@
      "levels": [
       {
        "start": 167,
-       "end": 176,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L167-L176",
+       "end": 445,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L167-L445",
        "lines": [
         {
          "n": 167,
@@ -1313,6 +2001,126 @@
         {
          "n": 176,
          "t": "    carcass_width_m: float | None = None"
+        },
+        {
+         "n": 177,
+         "t": "    carcass_depth_m: float | None = None"
+        },
+        {
+         "n": 178,
+         "t": "    carcass_height_m: float | None = None"
+        },
+        {
+         "n": 179,
+         "t": "    rect_side_panel_t_m: float | None = None"
+        },
+        {
+         "n": 180,
+         "t": "    shell_wall_t_m: float | None = None"
+        },
+        {
+         "n": 181,
+         "t": "    front_opening_deg: float | None = None"
+        },
+        {
+         "n": 182,
+         "t": "    taper_top_ratio: float | None = None"
+        },
+        {
+         "n": 183,
+         "t": "    cane_frame_w_m: float | None = None"
+        },
+        {
+         "n": 184,
+         "t": "    curtain_pleat_depth_m: float | None = None"
+        },
+        {
+         "n": 185,
+         "t": "    fret_bar_w_m: float | None = None"
+        },
+        {
+         "n": 186,
+         "t": "    raise_bevel_m: float | None = None"
+        },
+        {
+         "n": 187,
+         "t": "    slab_t_m: float | None = None"
+        },
+        {
+         "n": 188,
+         "t": "    door_swing_rad: float | None = None"
+        },
+        {
+         "n": 189,
+         "t": "    slide_travel_m: float | None = None"
+        },
+        {
+         "n": 190,
+         "t": "    fold_swing_rad: float | None = None"
+        },
+        {
+         "n": 191,
+         "t": "    metal_leg_h_m: float | None = None"
+        },
+        {
+         "n": 192,
+         "t": "    dowel_leg_h_m: float | None = None"
+        },
+        {
+         "n": 193,
+         "t": "    turned_foot_h_m: float | None = None"
+        },
+        {
+         "n": 194,
+         "t": "    plinth_h_m: float | None = None"
+        },
+        {
+         "n": 195,
+         "t": "    toe_kick_h_m: float | None = None"
+        },
+        {
+         "n": 196,
+         "t": "    mount_clearance_m: float | None = None"
+        },
+        {
+         "n": 197,
+         "t": "    shelf_t_m: float | None = None"
+        },
+        {
+         "n": 198,
+         "t": "    edge_band_h_m: float | None = None"
+        },
+        {
+         "n": 199,
+         "t": "    palette: int = 0"
+        },
+        {
+         "n": 200,
+         "t": "    name: str = \"pictureX_0611_Cabinet_with_doors\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 441,
+         "t": "        wall_t = 0.024"
+        },
+        {
+         "n": 442,
+         "t": "    else:"
+        },
+        {
+         "n": 443,
+         "t": "        width = _clamp(_pick(config.carcass_width_m, 0.98), 0.66, 1.50)"
+        },
+        {
+         "n": 444,
+         "t": "        depth = _clamp(_pick(config.carcass_depth_m, 0.42), 0.34, 0.50)"
+        },
+        {
+         "n": 445,
+         "t": "        height = _clamp(_pick(config.carcass_height_m, 1.24), 0.92, 1.80)"
         }
        ],
        "highlight": [
@@ -1321,8 +2129,8 @@
       },
       {
        "start": 167,
-       "end": 176,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L167-L176",
+       "end": 445,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L167-L445",
        "lines": [
         {
          "n": 167,
@@ -1363,6 +2171,126 @@
         {
          "n": 176,
          "t": "    carcass_width_m: float | None = None"
+        },
+        {
+         "n": 177,
+         "t": "    carcass_depth_m: float | None = None"
+        },
+        {
+         "n": 178,
+         "t": "    carcass_height_m: float | None = None"
+        },
+        {
+         "n": 179,
+         "t": "    rect_side_panel_t_m: float | None = None"
+        },
+        {
+         "n": 180,
+         "t": "    shell_wall_t_m: float | None = None"
+        },
+        {
+         "n": 181,
+         "t": "    front_opening_deg: float | None = None"
+        },
+        {
+         "n": 182,
+         "t": "    taper_top_ratio: float | None = None"
+        },
+        {
+         "n": 183,
+         "t": "    cane_frame_w_m: float | None = None"
+        },
+        {
+         "n": 184,
+         "t": "    curtain_pleat_depth_m: float | None = None"
+        },
+        {
+         "n": 185,
+         "t": "    fret_bar_w_m: float | None = None"
+        },
+        {
+         "n": 186,
+         "t": "    raise_bevel_m: float | None = None"
+        },
+        {
+         "n": 187,
+         "t": "    slab_t_m: float | None = None"
+        },
+        {
+         "n": 188,
+         "t": "    door_swing_rad: float | None = None"
+        },
+        {
+         "n": 189,
+         "t": "    slide_travel_m: float | None = None"
+        },
+        {
+         "n": 190,
+         "t": "    fold_swing_rad: float | None = None"
+        },
+        {
+         "n": 191,
+         "t": "    metal_leg_h_m: float | None = None"
+        },
+        {
+         "n": 192,
+         "t": "    dowel_leg_h_m: float | None = None"
+        },
+        {
+         "n": 193,
+         "t": "    turned_foot_h_m: float | None = None"
+        },
+        {
+         "n": 194,
+         "t": "    plinth_h_m: float | None = None"
+        },
+        {
+         "n": 195,
+         "t": "    toe_kick_h_m: float | None = None"
+        },
+        {
+         "n": 196,
+         "t": "    mount_clearance_m: float | None = None"
+        },
+        {
+         "n": 197,
+         "t": "    shelf_t_m: float | None = None"
+        },
+        {
+         "n": 198,
+         "t": "    edge_band_h_m: float | None = None"
+        },
+        {
+         "n": 199,
+         "t": "    palette: int = 0"
+        },
+        {
+         "n": 200,
+         "t": "    name: str = \"pictureX_0611_Cabinet_with_doors\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 441,
+         "t": "        wall_t = 0.024"
+        },
+        {
+         "n": 442,
+         "t": "    else:"
+        },
+        {
+         "n": 443,
+         "t": "        width = _clamp(_pick(config.carcass_width_m, 0.98), 0.66, 1.50)"
+        },
+        {
+         "n": 444,
+         "t": "        depth = _clamp(_pick(config.carcass_depth_m, 0.42), 0.34, 0.50)"
+        },
+        {
+         "n": 445,
+         "t": "        height = _clamp(_pick(config.carcass_height_m, 1.24), 0.92, 1.80)"
         }
        ],
        "highlight": [
@@ -1371,8 +2299,8 @@
       },
       {
        "start": 167,
-       "end": 176,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L167-L176",
+       "end": 445,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L167-L445",
        "lines": [
         {
          "n": 167,
@@ -1413,6 +2341,126 @@
         {
          "n": 176,
          "t": "    carcass_width_m: float | None = None"
+        },
+        {
+         "n": 177,
+         "t": "    carcass_depth_m: float | None = None"
+        },
+        {
+         "n": 178,
+         "t": "    carcass_height_m: float | None = None"
+        },
+        {
+         "n": 179,
+         "t": "    rect_side_panel_t_m: float | None = None"
+        },
+        {
+         "n": 180,
+         "t": "    shell_wall_t_m: float | None = None"
+        },
+        {
+         "n": 181,
+         "t": "    front_opening_deg: float | None = None"
+        },
+        {
+         "n": 182,
+         "t": "    taper_top_ratio: float | None = None"
+        },
+        {
+         "n": 183,
+         "t": "    cane_frame_w_m: float | None = None"
+        },
+        {
+         "n": 184,
+         "t": "    curtain_pleat_depth_m: float | None = None"
+        },
+        {
+         "n": 185,
+         "t": "    fret_bar_w_m: float | None = None"
+        },
+        {
+         "n": 186,
+         "t": "    raise_bevel_m: float | None = None"
+        },
+        {
+         "n": 187,
+         "t": "    slab_t_m: float | None = None"
+        },
+        {
+         "n": 188,
+         "t": "    door_swing_rad: float | None = None"
+        },
+        {
+         "n": 189,
+         "t": "    slide_travel_m: float | None = None"
+        },
+        {
+         "n": 190,
+         "t": "    fold_swing_rad: float | None = None"
+        },
+        {
+         "n": 191,
+         "t": "    metal_leg_h_m: float | None = None"
+        },
+        {
+         "n": 192,
+         "t": "    dowel_leg_h_m: float | None = None"
+        },
+        {
+         "n": 193,
+         "t": "    turned_foot_h_m: float | None = None"
+        },
+        {
+         "n": 194,
+         "t": "    plinth_h_m: float | None = None"
+        },
+        {
+         "n": 195,
+         "t": "    toe_kick_h_m: float | None = None"
+        },
+        {
+         "n": 196,
+         "t": "    mount_clearance_m: float | None = None"
+        },
+        {
+         "n": 197,
+         "t": "    shelf_t_m: float | None = None"
+        },
+        {
+         "n": 198,
+         "t": "    edge_band_h_m: float | None = None"
+        },
+        {
+         "n": 199,
+         "t": "    palette: int = 0"
+        },
+        {
+         "n": 200,
+         "t": "    name: str = \"pictureX_0611_Cabinet_with_doors\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 441,
+         "t": "        wall_t = 0.024"
+        },
+        {
+         "n": 442,
+         "t": "    else:"
+        },
+        {
+         "n": 443,
+         "t": "        width = _clamp(_pick(config.carcass_width_m, 0.98), 0.66, 1.50)"
+        },
+        {
+         "n": 444,
+         "t": "        depth = _clamp(_pick(config.carcass_depth_m, 0.42), 0.34, 0.50)"
+        },
+        {
+         "n": 445,
+         "t": "        height = _clamp(_pick(config.carcass_height_m, 1.24), 0.92, 1.80)"
         }
        ],
        "highlight": [
@@ -1421,8 +2469,8 @@
       },
       {
        "start": 167,
-       "end": 176,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L167-L176",
+       "end": 445,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/cabinet_doors.py#L167-L445",
        "lines": [
         {
          "n": 167,
@@ -1463,6 +2511,126 @@
         {
          "n": 176,
          "t": "    carcass_width_m: float | None = None"
+        },
+        {
+         "n": 177,
+         "t": "    carcass_depth_m: float | None = None"
+        },
+        {
+         "n": 178,
+         "t": "    carcass_height_m: float | None = None"
+        },
+        {
+         "n": 179,
+         "t": "    rect_side_panel_t_m: float | None = None"
+        },
+        {
+         "n": 180,
+         "t": "    shell_wall_t_m: float | None = None"
+        },
+        {
+         "n": 181,
+         "t": "    front_opening_deg: float | None = None"
+        },
+        {
+         "n": 182,
+         "t": "    taper_top_ratio: float | None = None"
+        },
+        {
+         "n": 183,
+         "t": "    cane_frame_w_m: float | None = None"
+        },
+        {
+         "n": 184,
+         "t": "    curtain_pleat_depth_m: float | None = None"
+        },
+        {
+         "n": 185,
+         "t": "    fret_bar_w_m: float | None = None"
+        },
+        {
+         "n": 186,
+         "t": "    raise_bevel_m: float | None = None"
+        },
+        {
+         "n": 187,
+         "t": "    slab_t_m: float | None = None"
+        },
+        {
+         "n": 188,
+         "t": "    door_swing_rad: float | None = None"
+        },
+        {
+         "n": 189,
+         "t": "    slide_travel_m: float | None = None"
+        },
+        {
+         "n": 190,
+         "t": "    fold_swing_rad: float | None = None"
+        },
+        {
+         "n": 191,
+         "t": "    metal_leg_h_m: float | None = None"
+        },
+        {
+         "n": 192,
+         "t": "    dowel_leg_h_m: float | None = None"
+        },
+        {
+         "n": 193,
+         "t": "    turned_foot_h_m: float | None = None"
+        },
+        {
+         "n": 194,
+         "t": "    plinth_h_m: float | None = None"
+        },
+        {
+         "n": 195,
+         "t": "    toe_kick_h_m: float | None = None"
+        },
+        {
+         "n": 196,
+         "t": "    mount_clearance_m: float | None = None"
+        },
+        {
+         "n": 197,
+         "t": "    shelf_t_m: float | None = None"
+        },
+        {
+         "n": 198,
+         "t": "    edge_band_h_m: float | None = None"
+        },
+        {
+         "n": 199,
+         "t": "    palette: int = 0"
+        },
+        {
+         "n": 200,
+         "t": "    name: str = \"pictureX_0611_Cabinet_with_doors\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 441,
+         "t": "        wall_t = 0.024"
+        },
+        {
+         "n": 442,
+         "t": "    else:"
+        },
+        {
+         "n": 443,
+         "t": "        width = _clamp(_pick(config.carcass_width_m, 0.98), 0.66, 1.50)"
+        },
+        {
+         "n": 444,
+         "t": "        depth = _clamp(_pick(config.carcass_depth_m, 0.42), 0.34, 0.50)"
+        },
+        {
+         "n": 445,
+         "t": "        height = _clamp(_pick(config.carcass_height_m, 1.24), 0.92, 1.80)"
         }
        ],
        "highlight": [
@@ -2191,10 +3359,22 @@
      "commit": "8dca3a5e329f6a81d5d4c492174eb10152200316",
      "levels": [
       {
-       "start": 664,
-       "end": 670,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L664-L670",
+       "start": 661,
+       "end": 675,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L661-L675",
        "lines": [
+        {
+         "n": 661,
+         "t": "def _panel_solid_specs(r: ResolvedFenceCascadeConfig, x_shift: float, z_shift: float = 0.0):"
+        },
+        {
+         "n": 662,
+         "t": "    specs: list[tuple[str, cq.Workplane, str]] = [(\"frame\", _frame_solid(r), \"frame\")]"
+        },
+        {
+         "n": 663,
+         "t": ""
+        },
         {
          "n": 664,
          "t": "    if r.panel_style == \"picket_tubular\":"
@@ -2222,6 +3402,26 @@
         {
          "n": 670,
          "t": "        specs.append((\"infill_upper\", _upper_pickets_solid(r), \"picket\"))"
+        },
+        {
+         "n": 671,
+         "t": ""
+        },
+        {
+         "n": 672,
+         "t": "    if r.feet_style == \"bridge_feet\":"
+        },
+        {
+         "n": 673,
+         "t": "        specs.append((\"feet\", _bridge_feet_solid(r), \"frame\"))"
+        },
+        {
+         "n": 674,
+         "t": "    else:"
+        },
+        {
+         "n": 675,
+         "t": "        specs.append((\"feet\", _flat_feet_solid(r), \"frame\"))"
         }
        ],
        "highlight": [
@@ -2229,10 +3429,22 @@
        ]
       },
       {
-       "start": 664,
-       "end": 670,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L664-L670",
+       "start": 661,
+       "end": 675,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L661-L675",
        "lines": [
+        {
+         "n": 661,
+         "t": "def _panel_solid_specs(r: ResolvedFenceCascadeConfig, x_shift: float, z_shift: float = 0.0):"
+        },
+        {
+         "n": 662,
+         "t": "    specs: list[tuple[str, cq.Workplane, str]] = [(\"frame\", _frame_solid(r), \"frame\")]"
+        },
+        {
+         "n": 663,
+         "t": ""
+        },
         {
          "n": 664,
          "t": "    if r.panel_style == \"picket_tubular\":"
@@ -2260,6 +3472,26 @@
         {
          "n": 670,
          "t": "        specs.append((\"infill_upper\", _upper_pickets_solid(r), \"picket\"))"
+        },
+        {
+         "n": 671,
+         "t": ""
+        },
+        {
+         "n": 672,
+         "t": "    if r.feet_style == \"bridge_feet\":"
+        },
+        {
+         "n": 673,
+         "t": "        specs.append((\"feet\", _bridge_feet_solid(r), \"frame\"))"
+        },
+        {
+         "n": 674,
+         "t": "    else:"
+        },
+        {
+         "n": 675,
+         "t": "        specs.append((\"feet\", _flat_feet_solid(r), \"frame\"))"
         }
        ],
        "highlight": [
@@ -2267,10 +3499,22 @@
        ]
       },
       {
-       "start": 664,
-       "end": 670,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L664-L670",
+       "start": 661,
+       "end": 675,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L661-L675",
        "lines": [
+        {
+         "n": 661,
+         "t": "def _panel_solid_specs(r: ResolvedFenceCascadeConfig, x_shift: float, z_shift: float = 0.0):"
+        },
+        {
+         "n": 662,
+         "t": "    specs: list[tuple[str, cq.Workplane, str]] = [(\"frame\", _frame_solid(r), \"frame\")]"
+        },
+        {
+         "n": 663,
+         "t": ""
+        },
         {
          "n": 664,
          "t": "    if r.panel_style == \"picket_tubular\":"
@@ -2298,6 +3542,26 @@
         {
          "n": 670,
          "t": "        specs.append((\"infill_upper\", _upper_pickets_solid(r), \"picket\"))"
+        },
+        {
+         "n": 671,
+         "t": ""
+        },
+        {
+         "n": 672,
+         "t": "    if r.feet_style == \"bridge_feet\":"
+        },
+        {
+         "n": 673,
+         "t": "        specs.append((\"feet\", _bridge_feet_solid(r), \"frame\"))"
+        },
+        {
+         "n": 674,
+         "t": "    else:"
+        },
+        {
+         "n": 675,
+         "t": "        specs.append((\"feet\", _flat_feet_solid(r), \"frame\"))"
         }
        ],
        "highlight": [
@@ -2313,8 +3577,8 @@
      "levels": [
       {
        "start": 182,
-       "end": 190,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L182-L190",
+       "end": 731,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L182-L731",
        "lines": [
         {
          "n": 182,
@@ -2351,6 +3615,58 @@
         {
          "n": 190,
          "t": "    panel_height_scale: float = 1.0"
+        },
+        {
+         "n": 191,
+         "t": "    infill_density_scale: float = 1.0"
+        },
+        {
+         "n": 192,
+         "t": "    foot_spread_scale: float = 1.0"
+        },
+        {
+         "n": 193,
+         "t": "    joint_limit_scale: float = 1.0"
+        },
+        {
+         "n": 194,
+         "t": "    rest_fold_scale: float = 1.0"
+        },
+        {
+         "n": 195,
+         "t": "    name: str = \"fence_cascade\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 725,
+         "t": "    parts = [model.part(\"panel_0\")]"
+        },
+        {
+         "n": 726,
+         "t": "    _add_panel_visuals(parts[0], root_meshes, mats)"
+        },
+        {
+         "n": 727,
+         "t": ""
+        },
+        {
+         "n": 728,
+         "t": "    for i in range(1, r.panel_count):"
+        },
+        {
+         "n": 729,
+         "t": "        panel = model.part(f\"panel_{i}\")"
+        },
+        {
+         "n": 730,
+         "t": "        _add_panel_visuals(panel, linked_meshes, mats)"
+        },
+        {
+         "n": 731,
+         "t": "        parts.append(panel)"
         }
        ],
        "highlight": [
@@ -2359,8 +3675,8 @@
       },
       {
        "start": 182,
-       "end": 190,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L182-L190",
+       "end": 731,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L182-L731",
        "lines": [
         {
          "n": 182,
@@ -2397,6 +3713,58 @@
         {
          "n": 190,
          "t": "    panel_height_scale: float = 1.0"
+        },
+        {
+         "n": 191,
+         "t": "    infill_density_scale: float = 1.0"
+        },
+        {
+         "n": 192,
+         "t": "    foot_spread_scale: float = 1.0"
+        },
+        {
+         "n": 193,
+         "t": "    joint_limit_scale: float = 1.0"
+        },
+        {
+         "n": 194,
+         "t": "    rest_fold_scale: float = 1.0"
+        },
+        {
+         "n": 195,
+         "t": "    name: str = \"fence_cascade\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 725,
+         "t": "    parts = [model.part(\"panel_0\")]"
+        },
+        {
+         "n": 726,
+         "t": "    _add_panel_visuals(parts[0], root_meshes, mats)"
+        },
+        {
+         "n": 727,
+         "t": ""
+        },
+        {
+         "n": 728,
+         "t": "    for i in range(1, r.panel_count):"
+        },
+        {
+         "n": 729,
+         "t": "        panel = model.part(f\"panel_{i}\")"
+        },
+        {
+         "n": 730,
+         "t": "        _add_panel_visuals(panel, linked_meshes, mats)"
+        },
+        {
+         "n": 731,
+         "t": "        parts.append(panel)"
         }
        ],
        "highlight": [
@@ -2405,8 +3773,8 @@
       },
       {
        "start": 182,
-       "end": 190,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L182-L190",
+       "end": 731,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L182-L731",
        "lines": [
         {
          "n": 182,
@@ -2443,6 +3811,58 @@
         {
          "n": 190,
          "t": "    panel_height_scale: float = 1.0"
+        },
+        {
+         "n": 191,
+         "t": "    infill_density_scale: float = 1.0"
+        },
+        {
+         "n": 192,
+         "t": "    foot_spread_scale: float = 1.0"
+        },
+        {
+         "n": 193,
+         "t": "    joint_limit_scale: float = 1.0"
+        },
+        {
+         "n": 194,
+         "t": "    rest_fold_scale: float = 1.0"
+        },
+        {
+         "n": 195,
+         "t": "    name: str = \"fence_cascade\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 725,
+         "t": "    parts = [model.part(\"panel_0\")]"
+        },
+        {
+         "n": 726,
+         "t": "    _add_panel_visuals(parts[0], root_meshes, mats)"
+        },
+        {
+         "n": 727,
+         "t": ""
+        },
+        {
+         "n": 728,
+         "t": "    for i in range(1, r.panel_count):"
+        },
+        {
+         "n": 729,
+         "t": "        panel = model.part(f\"panel_{i}\")"
+        },
+        {
+         "n": 730,
+         "t": "        _add_panel_visuals(panel, linked_meshes, mats)"
+        },
+        {
+         "n": 731,
+         "t": "        parts.append(panel)"
         }
        ],
        "highlight": [
@@ -2451,8 +3871,8 @@
       },
       {
        "start": 182,
-       "end": 190,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L182-L190",
+       "end": 731,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L182-L731",
        "lines": [
         {
          "n": 182,
@@ -2489,6 +3909,58 @@
         {
          "n": 190,
          "t": "    panel_height_scale: float = 1.0"
+        },
+        {
+         "n": 191,
+         "t": "    infill_density_scale: float = 1.0"
+        },
+        {
+         "n": 192,
+         "t": "    foot_spread_scale: float = 1.0"
+        },
+        {
+         "n": 193,
+         "t": "    joint_limit_scale: float = 1.0"
+        },
+        {
+         "n": 194,
+         "t": "    rest_fold_scale: float = 1.0"
+        },
+        {
+         "n": 195,
+         "t": "    name: str = \"fence_cascade\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 725,
+         "t": "    parts = [model.part(\"panel_0\")]"
+        },
+        {
+         "n": 726,
+         "t": "    _add_panel_visuals(parts[0], root_meshes, mats)"
+        },
+        {
+         "n": 727,
+         "t": ""
+        },
+        {
+         "n": 728,
+         "t": "    for i in range(1, r.panel_count):"
+        },
+        {
+         "n": 729,
+         "t": "        panel = model.part(f\"panel_{i}\")"
+        },
+        {
+         "n": 730,
+         "t": "        _add_panel_visuals(panel, linked_meshes, mats)"
+        },
+        {
+         "n": 731,
+         "t": "        parts.append(panel)"
         }
        ],
        "highlight": [
@@ -2504,8 +3976,8 @@
      "levels": [
       {
        "start": 182,
-       "end": 190,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L182-L190",
+       "end": 311,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L182-L311",
        "lines": [
         {
          "n": 182,
@@ -2542,6 +4014,58 @@
         {
          "n": 190,
          "t": "    panel_height_scale: float = 1.0"
+        },
+        {
+         "n": 191,
+         "t": "    infill_density_scale: float = 1.0"
+        },
+        {
+         "n": 192,
+         "t": "    foot_spread_scale: float = 1.0"
+        },
+        {
+         "n": 193,
+         "t": "    joint_limit_scale: float = 1.0"
+        },
+        {
+         "n": 194,
+         "t": "    rest_fold_scale: float = 1.0"
+        },
+        {
+         "n": 195,
+         "t": "    name: str = \"fence_cascade\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 305,
+         "t": "    panel_count = int(cfg.panel_count) if cfg.panel_count is not None else 3"
+        },
+        {
+         "n": 306,
+         "t": "    panel_count = int(_clamp(panel_count, N_MIN, N_MAX))"
+        },
+        {
+         "n": 307,
+         "t": ""
+        },
+        {
+         "n": 308,
+         "t": "    len_scale = _clamp(cfg.panel_len_scale, 0.90, 1.12)"
+        },
+        {
+         "n": 309,
+         "t": "    height_scale = _clamp(cfg.panel_height_scale, 0.90, 1.15)"
+        },
+        {
+         "n": 310,
+         "t": "    density_scale = _clamp(cfg.infill_density_scale, 0.85, 1.20)"
+        },
+        {
+         "n": 311,
+         "t": "    foot_scale = _clamp(cfg.foot_spread_scale, 0.85, 1.15)"
         }
        ],
        "highlight": [
@@ -2550,8 +4074,8 @@
       },
       {
        "start": 182,
-       "end": 190,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L182-L190",
+       "end": 311,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L182-L311",
        "lines": [
         {
          "n": 182,
@@ -2588,6 +4112,58 @@
         {
          "n": 190,
          "t": "    panel_height_scale: float = 1.0"
+        },
+        {
+         "n": 191,
+         "t": "    infill_density_scale: float = 1.0"
+        },
+        {
+         "n": 192,
+         "t": "    foot_spread_scale: float = 1.0"
+        },
+        {
+         "n": 193,
+         "t": "    joint_limit_scale: float = 1.0"
+        },
+        {
+         "n": 194,
+         "t": "    rest_fold_scale: float = 1.0"
+        },
+        {
+         "n": 195,
+         "t": "    name: str = \"fence_cascade\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 305,
+         "t": "    panel_count = int(cfg.panel_count) if cfg.panel_count is not None else 3"
+        },
+        {
+         "n": 306,
+         "t": "    panel_count = int(_clamp(panel_count, N_MIN, N_MAX))"
+        },
+        {
+         "n": 307,
+         "t": ""
+        },
+        {
+         "n": 308,
+         "t": "    len_scale = _clamp(cfg.panel_len_scale, 0.90, 1.12)"
+        },
+        {
+         "n": 309,
+         "t": "    height_scale = _clamp(cfg.panel_height_scale, 0.90, 1.15)"
+        },
+        {
+         "n": 310,
+         "t": "    density_scale = _clamp(cfg.infill_density_scale, 0.85, 1.20)"
+        },
+        {
+         "n": 311,
+         "t": "    foot_scale = _clamp(cfg.foot_spread_scale, 0.85, 1.15)"
         }
        ],
        "highlight": [
@@ -2596,8 +4172,8 @@
       },
       {
        "start": 182,
-       "end": 190,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L182-L190",
+       "end": 311,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L182-L311",
        "lines": [
         {
          "n": 182,
@@ -2634,6 +4210,58 @@
         {
          "n": 190,
          "t": "    panel_height_scale: float = 1.0"
+        },
+        {
+         "n": 191,
+         "t": "    infill_density_scale: float = 1.0"
+        },
+        {
+         "n": 192,
+         "t": "    foot_spread_scale: float = 1.0"
+        },
+        {
+         "n": 193,
+         "t": "    joint_limit_scale: float = 1.0"
+        },
+        {
+         "n": 194,
+         "t": "    rest_fold_scale: float = 1.0"
+        },
+        {
+         "n": 195,
+         "t": "    name: str = \"fence_cascade\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 305,
+         "t": "    panel_count = int(cfg.panel_count) if cfg.panel_count is not None else 3"
+        },
+        {
+         "n": 306,
+         "t": "    panel_count = int(_clamp(panel_count, N_MIN, N_MAX))"
+        },
+        {
+         "n": 307,
+         "t": ""
+        },
+        {
+         "n": 308,
+         "t": "    len_scale = _clamp(cfg.panel_len_scale, 0.90, 1.12)"
+        },
+        {
+         "n": 309,
+         "t": "    height_scale = _clamp(cfg.panel_height_scale, 0.90, 1.15)"
+        },
+        {
+         "n": 310,
+         "t": "    density_scale = _clamp(cfg.infill_density_scale, 0.85, 1.20)"
+        },
+        {
+         "n": 311,
+         "t": "    foot_scale = _clamp(cfg.foot_spread_scale, 0.85, 1.15)"
         }
        ],
        "highlight": [
@@ -2642,8 +4270,8 @@
       },
       {
        "start": 182,
-       "end": 190,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L182-L190",
+       "end": 311,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Fence_Cascade_fences_MORE_THAN_1.py#L182-L311",
        "lines": [
         {
          "n": 182,
@@ -2680,6 +4308,58 @@
         {
          "n": 190,
          "t": "    panel_height_scale: float = 1.0"
+        },
+        {
+         "n": 191,
+         "t": "    infill_density_scale: float = 1.0"
+        },
+        {
+         "n": 192,
+         "t": "    foot_spread_scale: float = 1.0"
+        },
+        {
+         "n": 193,
+         "t": "    joint_limit_scale: float = 1.0"
+        },
+        {
+         "n": 194,
+         "t": "    rest_fold_scale: float = 1.0"
+        },
+        {
+         "n": 195,
+         "t": "    name: str = \"fence_cascade\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 305,
+         "t": "    panel_count = int(cfg.panel_count) if cfg.panel_count is not None else 3"
+        },
+        {
+         "n": 306,
+         "t": "    panel_count = int(_clamp(panel_count, N_MIN, N_MAX))"
+        },
+        {
+         "n": 307,
+         "t": ""
+        },
+        {
+         "n": 308,
+         "t": "    len_scale = _clamp(cfg.panel_len_scale, 0.90, 1.12)"
+        },
+        {
+         "n": 309,
+         "t": "    height_scale = _clamp(cfg.panel_height_scale, 0.90, 1.15)"
+        },
+        {
+         "n": 310,
+         "t": "    density_scale = _clamp(cfg.infill_density_scale, 0.85, 1.20)"
+        },
+        {
+         "n": 311,
+         "t": "    foot_scale = _clamp(cfg.foot_spread_scale, 0.85, 1.15)"
         }
        ],
        "highlight": [
@@ -3768,8 +5448,8 @@
      "levels": [
       {
        "start": 1426,
-       "end": 1432,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L1426-L1432",
+       "end": 1840,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L1426-L1840",
        "lines": [
         {
          "n": 1426,
@@ -3798,6 +5478,34 @@
         {
          "n": 1432,
          "t": "}"
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 1835,
+         "t": "    gondola_builder = GONDOLA_STYLE_BUILDERS[resolved.gondola_style]"
+        },
+        {
+         "n": 1836,
+         "t": "    gondola_swing = gondola_swing_limit(resolved)"
+        },
+        {
+         "n": 1837,
+         "t": "    for i in range(1, resolved.num_gondolas + 1):"
+        },
+        {
+         "n": 1838,
+         "t": "        gondola = model.part(f\"gondola_{i}\")"
+        },
+        {
+         "n": 1839,
+         "t": "        if gondola_palette_mats:"
+        },
+        {
+         "n": 1840,
+         "t": "            this_body_mat = gondola_palette_mats[(i - 1) % len(gondola_palette_mats)]"
         }
        ],
        "highlight": [
@@ -3806,8 +5514,8 @@
       },
       {
        "start": 1426,
-       "end": 1432,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L1426-L1432",
+       "end": 1840,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L1426-L1840",
        "lines": [
         {
          "n": 1426,
@@ -3836,6 +5544,34 @@
         {
          "n": 1432,
          "t": "}"
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 1835,
+         "t": "    gondola_builder = GONDOLA_STYLE_BUILDERS[resolved.gondola_style]"
+        },
+        {
+         "n": 1836,
+         "t": "    gondola_swing = gondola_swing_limit(resolved)"
+        },
+        {
+         "n": 1837,
+         "t": "    for i in range(1, resolved.num_gondolas + 1):"
+        },
+        {
+         "n": 1838,
+         "t": "        gondola = model.part(f\"gondola_{i}\")"
+        },
+        {
+         "n": 1839,
+         "t": "        if gondola_palette_mats:"
+        },
+        {
+         "n": 1840,
+         "t": "            this_body_mat = gondola_palette_mats[(i - 1) % len(gondola_palette_mats)]"
         }
        ],
        "highlight": [
@@ -3844,8 +5580,8 @@
       },
       {
        "start": 1426,
-       "end": 1432,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L1426-L1432",
+       "end": 1840,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L1426-L1840",
        "lines": [
         {
          "n": 1426,
@@ -3874,6 +5610,34 @@
         {
          "n": 1432,
          "t": "}"
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 1835,
+         "t": "    gondola_builder = GONDOLA_STYLE_BUILDERS[resolved.gondola_style]"
+        },
+        {
+         "n": 1836,
+         "t": "    gondola_swing = gondola_swing_limit(resolved)"
+        },
+        {
+         "n": 1837,
+         "t": "    for i in range(1, resolved.num_gondolas + 1):"
+        },
+        {
+         "n": 1838,
+         "t": "        gondola = model.part(f\"gondola_{i}\")"
+        },
+        {
+         "n": 1839,
+         "t": "        if gondola_palette_mats:"
+        },
+        {
+         "n": 1840,
+         "t": "            this_body_mat = gondola_palette_mats[(i - 1) % len(gondola_palette_mats)]"
         }
        ],
        "highlight": [
@@ -3882,8 +5646,8 @@
       },
       {
        "start": 1426,
-       "end": 1432,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L1426-L1432",
+       "end": 1840,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L1426-L1840",
        "lines": [
         {
          "n": 1426,
@@ -3912,6 +5676,34 @@
         {
          "n": 1432,
          "t": "}"
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 1835,
+         "t": "    gondola_builder = GONDOLA_STYLE_BUILDERS[resolved.gondola_style]"
+        },
+        {
+         "n": 1836,
+         "t": "    gondola_swing = gondola_swing_limit(resolved)"
+        },
+        {
+         "n": 1837,
+         "t": "    for i in range(1, resolved.num_gondolas + 1):"
+        },
+        {
+         "n": 1838,
+         "t": "        gondola = model.part(f\"gondola_{i}\")"
+        },
+        {
+         "n": 1839,
+         "t": "        if gondola_palette_mats:"
+        },
+        {
+         "n": 1840,
+         "t": "            this_body_mat = gondola_palette_mats[(i - 1) % len(gondola_palette_mats)]"
         }
        ],
        "highlight": [
@@ -3920,8 +5712,8 @@
       },
       {
        "start": 1426,
-       "end": 1432,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L1426-L1432",
+       "end": 1840,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L1426-L1840",
        "lines": [
         {
          "n": 1426,
@@ -3950,6 +5742,34 @@
         {
          "n": 1432,
          "t": "}"
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 1835,
+         "t": "    gondola_builder = GONDOLA_STYLE_BUILDERS[resolved.gondola_style]"
+        },
+        {
+         "n": 1836,
+         "t": "    gondola_swing = gondola_swing_limit(resolved)"
+        },
+        {
+         "n": 1837,
+         "t": "    for i in range(1, resolved.num_gondolas + 1):"
+        },
+        {
+         "n": 1838,
+         "t": "        gondola = model.part(f\"gondola_{i}\")"
+        },
+        {
+         "n": 1839,
+         "t": "        if gondola_palette_mats:"
+        },
+        {
+         "n": 1840,
+         "t": "            this_body_mat = gondola_palette_mats[(i - 1) % len(gondola_palette_mats)]"
         }
        ],
        "highlight": [
@@ -3965,8 +5785,8 @@
      "levels": [
       {
        "start": 258,
-       "end": 270,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L258-L270",
+       "end": 1817,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L258-L1817",
        "lines": [
         {
          "n": 258,
@@ -4019,6 +5839,90 @@
         {
          "n": 270,
          "t": "    rim_radius: float | None = None"
+        },
+        {
+         "n": 271,
+         "t": "    inner_rim_radius: float | None = None"
+        },
+        {
+         "n": 272,
+         "t": "    wheel_half_width: float = DEFAULT_WHEEL_HALF_WIDTH"
+        },
+        {
+         "n": 273,
+         "t": "    axle_z: float | None = None"
+        },
+        {
+         "n": 274,
+         "t": "    boarding_bridge_enabled: bool = False"
+        },
+        {
+         "n": 275,
+         "t": "    loading_plinth_enabled: bool = False"
+        },
+        {
+         "n": 276,
+         "t": "    operator_booth_enabled: bool = False"
+        },
+        {
+         "n": 277,
+         "t": "    drive_house_enabled: bool = False"
+        },
+        {
+         "n": 278,
+         "t": "    service_deck_enabled: bool = False"
+        },
+        {
+         "n": 279,
+         "t": "    frame_palette: FramePaletteName = \"painted_white\""
+        },
+        {
+         "n": 280,
+         "t": "    cabin_palette: CabinPaletteName = \"cream_and_white\""
+        },
+        {
+         "n": 281,
+         "t": "    glass_tint: GlassTintName = \"smoky_blue\""
+        },
+        {
+         "n": 282,
+         "t": "    gondola_palette: GondolaPaletteName = \"none\""
+        },
+        {
+         "n": 283,
+         "t": "    name: str = \"reference_ferris_wheel\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 1811,
+         "t": "                name=f\"{side}_spoke_{i}\","
+        },
+        {
+         "n": 1812,
+         "t": "            )"
+        },
+        {
+         "n": 1813,
+         "t": "    gondola_pivots: dict[int, tuple[float, float, float]] = {}"
+        },
+        {
+         "n": 1814,
+         "t": "    for i in range(resolved.num_gondolas):"
+        },
+        {
+         "n": 1815,
+         "t": "        angle = _gondola_angle(i, resolved.num_gondolas)"
+        },
+        {
+         "n": 1816,
+         "t": "        gondola_pivots[i + 1] = _add_gondola_mounting("
+        },
+        {
+         "n": 1817,
+         "t": "            wheel,"
         }
        ],
        "highlight": [
@@ -4027,8 +5931,8 @@
       },
       {
        "start": 258,
-       "end": 270,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L258-L270",
+       "end": 1817,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L258-L1817",
        "lines": [
         {
          "n": 258,
@@ -4081,6 +5985,90 @@
         {
          "n": 270,
          "t": "    rim_radius: float | None = None"
+        },
+        {
+         "n": 271,
+         "t": "    inner_rim_radius: float | None = None"
+        },
+        {
+         "n": 272,
+         "t": "    wheel_half_width: float = DEFAULT_WHEEL_HALF_WIDTH"
+        },
+        {
+         "n": 273,
+         "t": "    axle_z: float | None = None"
+        },
+        {
+         "n": 274,
+         "t": "    boarding_bridge_enabled: bool = False"
+        },
+        {
+         "n": 275,
+         "t": "    loading_plinth_enabled: bool = False"
+        },
+        {
+         "n": 276,
+         "t": "    operator_booth_enabled: bool = False"
+        },
+        {
+         "n": 277,
+         "t": "    drive_house_enabled: bool = False"
+        },
+        {
+         "n": 278,
+         "t": "    service_deck_enabled: bool = False"
+        },
+        {
+         "n": 279,
+         "t": "    frame_palette: FramePaletteName = \"painted_white\""
+        },
+        {
+         "n": 280,
+         "t": "    cabin_palette: CabinPaletteName = \"cream_and_white\""
+        },
+        {
+         "n": 281,
+         "t": "    glass_tint: GlassTintName = \"smoky_blue\""
+        },
+        {
+         "n": 282,
+         "t": "    gondola_palette: GondolaPaletteName = \"none\""
+        },
+        {
+         "n": 283,
+         "t": "    name: str = \"reference_ferris_wheel\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 1811,
+         "t": "                name=f\"{side}_spoke_{i}\","
+        },
+        {
+         "n": 1812,
+         "t": "            )"
+        },
+        {
+         "n": 1813,
+         "t": "    gondola_pivots: dict[int, tuple[float, float, float]] = {}"
+        },
+        {
+         "n": 1814,
+         "t": "    for i in range(resolved.num_gondolas):"
+        },
+        {
+         "n": 1815,
+         "t": "        angle = _gondola_angle(i, resolved.num_gondolas)"
+        },
+        {
+         "n": 1816,
+         "t": "        gondola_pivots[i + 1] = _add_gondola_mounting("
+        },
+        {
+         "n": 1817,
+         "t": "            wheel,"
         }
        ],
        "highlight": [
@@ -4089,8 +6077,8 @@
       },
       {
        "start": 258,
-       "end": 270,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L258-L270",
+       "end": 1817,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L258-L1817",
        "lines": [
         {
          "n": 258,
@@ -4143,6 +6131,90 @@
         {
          "n": 270,
          "t": "    rim_radius: float | None = None"
+        },
+        {
+         "n": 271,
+         "t": "    inner_rim_radius: float | None = None"
+        },
+        {
+         "n": 272,
+         "t": "    wheel_half_width: float = DEFAULT_WHEEL_HALF_WIDTH"
+        },
+        {
+         "n": 273,
+         "t": "    axle_z: float | None = None"
+        },
+        {
+         "n": 274,
+         "t": "    boarding_bridge_enabled: bool = False"
+        },
+        {
+         "n": 275,
+         "t": "    loading_plinth_enabled: bool = False"
+        },
+        {
+         "n": 276,
+         "t": "    operator_booth_enabled: bool = False"
+        },
+        {
+         "n": 277,
+         "t": "    drive_house_enabled: bool = False"
+        },
+        {
+         "n": 278,
+         "t": "    service_deck_enabled: bool = False"
+        },
+        {
+         "n": 279,
+         "t": "    frame_palette: FramePaletteName = \"painted_white\""
+        },
+        {
+         "n": 280,
+         "t": "    cabin_palette: CabinPaletteName = \"cream_and_white\""
+        },
+        {
+         "n": 281,
+         "t": "    glass_tint: GlassTintName = \"smoky_blue\""
+        },
+        {
+         "n": 282,
+         "t": "    gondola_palette: GondolaPaletteName = \"none\""
+        },
+        {
+         "n": 283,
+         "t": "    name: str = \"reference_ferris_wheel\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 1811,
+         "t": "                name=f\"{side}_spoke_{i}\","
+        },
+        {
+         "n": 1812,
+         "t": "            )"
+        },
+        {
+         "n": 1813,
+         "t": "    gondola_pivots: dict[int, tuple[float, float, float]] = {}"
+        },
+        {
+         "n": 1814,
+         "t": "    for i in range(resolved.num_gondolas):"
+        },
+        {
+         "n": 1815,
+         "t": "        angle = _gondola_angle(i, resolved.num_gondolas)"
+        },
+        {
+         "n": 1816,
+         "t": "        gondola_pivots[i + 1] = _add_gondola_mounting("
+        },
+        {
+         "n": 1817,
+         "t": "            wheel,"
         }
        ],
        "highlight": [
@@ -4151,8 +6223,8 @@
       },
       {
        "start": 258,
-       "end": 270,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L258-L270",
+       "end": 1817,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L258-L1817",
        "lines": [
         {
          "n": 258,
@@ -4205,6 +6277,90 @@
         {
          "n": 270,
          "t": "    rim_radius: float | None = None"
+        },
+        {
+         "n": 271,
+         "t": "    inner_rim_radius: float | None = None"
+        },
+        {
+         "n": 272,
+         "t": "    wheel_half_width: float = DEFAULT_WHEEL_HALF_WIDTH"
+        },
+        {
+         "n": 273,
+         "t": "    axle_z: float | None = None"
+        },
+        {
+         "n": 274,
+         "t": "    boarding_bridge_enabled: bool = False"
+        },
+        {
+         "n": 275,
+         "t": "    loading_plinth_enabled: bool = False"
+        },
+        {
+         "n": 276,
+         "t": "    operator_booth_enabled: bool = False"
+        },
+        {
+         "n": 277,
+         "t": "    drive_house_enabled: bool = False"
+        },
+        {
+         "n": 278,
+         "t": "    service_deck_enabled: bool = False"
+        },
+        {
+         "n": 279,
+         "t": "    frame_palette: FramePaletteName = \"painted_white\""
+        },
+        {
+         "n": 280,
+         "t": "    cabin_palette: CabinPaletteName = \"cream_and_white\""
+        },
+        {
+         "n": 281,
+         "t": "    glass_tint: GlassTintName = \"smoky_blue\""
+        },
+        {
+         "n": 282,
+         "t": "    gondola_palette: GondolaPaletteName = \"none\""
+        },
+        {
+         "n": 283,
+         "t": "    name: str = \"reference_ferris_wheel\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 1811,
+         "t": "                name=f\"{side}_spoke_{i}\","
+        },
+        {
+         "n": 1812,
+         "t": "            )"
+        },
+        {
+         "n": 1813,
+         "t": "    gondola_pivots: dict[int, tuple[float, float, float]] = {}"
+        },
+        {
+         "n": 1814,
+         "t": "    for i in range(resolved.num_gondolas):"
+        },
+        {
+         "n": 1815,
+         "t": "        angle = _gondola_angle(i, resolved.num_gondolas)"
+        },
+        {
+         "n": 1816,
+         "t": "        gondola_pivots[i + 1] = _add_gondola_mounting("
+        },
+        {
+         "n": 1817,
+         "t": "            wheel,"
         }
        ],
        "highlight": [
@@ -4220,8 +6376,8 @@
      "levels": [
       {
        "start": 258,
-       "end": 270,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L258-L270",
+       "end": 499,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L258-L499",
        "lines": [
         {
          "n": 258,
@@ -4274,6 +6430,90 @@
         {
          "n": 270,
          "t": "    rim_radius: float | None = None"
+        },
+        {
+         "n": 271,
+         "t": "    inner_rim_radius: float | None = None"
+        },
+        {
+         "n": 272,
+         "t": "    wheel_half_width: float = DEFAULT_WHEEL_HALF_WIDTH"
+        },
+        {
+         "n": 273,
+         "t": "    axle_z: float | None = None"
+        },
+        {
+         "n": 274,
+         "t": "    boarding_bridge_enabled: bool = False"
+        },
+        {
+         "n": 275,
+         "t": "    loading_plinth_enabled: bool = False"
+        },
+        {
+         "n": 276,
+         "t": "    operator_booth_enabled: bool = False"
+        },
+        {
+         "n": 277,
+         "t": "    drive_house_enabled: bool = False"
+        },
+        {
+         "n": 278,
+         "t": "    service_deck_enabled: bool = False"
+        },
+        {
+         "n": 279,
+         "t": "    frame_palette: FramePaletteName = \"painted_white\""
+        },
+        {
+         "n": 280,
+         "t": "    cabin_palette: CabinPaletteName = \"cream_and_white\""
+        },
+        {
+         "n": 281,
+         "t": "    glass_tint: GlassTintName = \"smoky_blue\""
+        },
+        {
+         "n": 282,
+         "t": "    gondola_palette: GondolaPaletteName = \"none\""
+        },
+        {
+         "n": 283,
+         "t": "    name: str = \"reference_ferris_wheel\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 493,
+         "t": "    if config.rim_radius is None:"
+        },
+        {
+         "n": 494,
+         "t": "        rim_radius = max(SCALE_MODE_BASE_RIM_RADIUS[config.scale_mode], required_radius)"
+        },
+        {
+         "n": 495,
+         "t": "    else:"
+        },
+        {
+         "n": 496,
+         "t": "        rim_radius = max(config.rim_radius, required_radius)"
+        },
+        {
+         "n": 497,
+         "t": "    inner_rim_radius = ("
+        },
+        {
+         "n": 498,
+         "t": "        rim_radius * 0.74"
+        },
+        {
+         "n": 499,
+         "t": "        if config.inner_rim_radius is None"
         }
        ],
        "highlight": [
@@ -4282,8 +6522,8 @@
       },
       {
        "start": 258,
-       "end": 270,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L258-L270",
+       "end": 499,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L258-L499",
        "lines": [
         {
          "n": 258,
@@ -4336,6 +6576,90 @@
         {
          "n": 270,
          "t": "    rim_radius: float | None = None"
+        },
+        {
+         "n": 271,
+         "t": "    inner_rim_radius: float | None = None"
+        },
+        {
+         "n": 272,
+         "t": "    wheel_half_width: float = DEFAULT_WHEEL_HALF_WIDTH"
+        },
+        {
+         "n": 273,
+         "t": "    axle_z: float | None = None"
+        },
+        {
+         "n": 274,
+         "t": "    boarding_bridge_enabled: bool = False"
+        },
+        {
+         "n": 275,
+         "t": "    loading_plinth_enabled: bool = False"
+        },
+        {
+         "n": 276,
+         "t": "    operator_booth_enabled: bool = False"
+        },
+        {
+         "n": 277,
+         "t": "    drive_house_enabled: bool = False"
+        },
+        {
+         "n": 278,
+         "t": "    service_deck_enabled: bool = False"
+        },
+        {
+         "n": 279,
+         "t": "    frame_palette: FramePaletteName = \"painted_white\""
+        },
+        {
+         "n": 280,
+         "t": "    cabin_palette: CabinPaletteName = \"cream_and_white\""
+        },
+        {
+         "n": 281,
+         "t": "    glass_tint: GlassTintName = \"smoky_blue\""
+        },
+        {
+         "n": 282,
+         "t": "    gondola_palette: GondolaPaletteName = \"none\""
+        },
+        {
+         "n": 283,
+         "t": "    name: str = \"reference_ferris_wheel\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 493,
+         "t": "    if config.rim_radius is None:"
+        },
+        {
+         "n": 494,
+         "t": "        rim_radius = max(SCALE_MODE_BASE_RIM_RADIUS[config.scale_mode], required_radius)"
+        },
+        {
+         "n": 495,
+         "t": "    else:"
+        },
+        {
+         "n": 496,
+         "t": "        rim_radius = max(config.rim_radius, required_radius)"
+        },
+        {
+         "n": 497,
+         "t": "    inner_rim_radius = ("
+        },
+        {
+         "n": 498,
+         "t": "        rim_radius * 0.74"
+        },
+        {
+         "n": 499,
+         "t": "        if config.inner_rim_radius is None"
         }
        ],
        "highlight": [
@@ -4344,8 +6668,8 @@
       },
       {
        "start": 258,
-       "end": 270,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L258-L270",
+       "end": 499,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L258-L499",
        "lines": [
         {
          "n": 258,
@@ -4398,6 +6722,90 @@
         {
          "n": 270,
          "t": "    rim_radius: float | None = None"
+        },
+        {
+         "n": 271,
+         "t": "    inner_rim_radius: float | None = None"
+        },
+        {
+         "n": 272,
+         "t": "    wheel_half_width: float = DEFAULT_WHEEL_HALF_WIDTH"
+        },
+        {
+         "n": 273,
+         "t": "    axle_z: float | None = None"
+        },
+        {
+         "n": 274,
+         "t": "    boarding_bridge_enabled: bool = False"
+        },
+        {
+         "n": 275,
+         "t": "    loading_plinth_enabled: bool = False"
+        },
+        {
+         "n": 276,
+         "t": "    operator_booth_enabled: bool = False"
+        },
+        {
+         "n": 277,
+         "t": "    drive_house_enabled: bool = False"
+        },
+        {
+         "n": 278,
+         "t": "    service_deck_enabled: bool = False"
+        },
+        {
+         "n": 279,
+         "t": "    frame_palette: FramePaletteName = \"painted_white\""
+        },
+        {
+         "n": 280,
+         "t": "    cabin_palette: CabinPaletteName = \"cream_and_white\""
+        },
+        {
+         "n": 281,
+         "t": "    glass_tint: GlassTintName = \"smoky_blue\""
+        },
+        {
+         "n": 282,
+         "t": "    gondola_palette: GondolaPaletteName = \"none\""
+        },
+        {
+         "n": 283,
+         "t": "    name: str = \"reference_ferris_wheel\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 493,
+         "t": "    if config.rim_radius is None:"
+        },
+        {
+         "n": 494,
+         "t": "        rim_radius = max(SCALE_MODE_BASE_RIM_RADIUS[config.scale_mode], required_radius)"
+        },
+        {
+         "n": 495,
+         "t": "    else:"
+        },
+        {
+         "n": 496,
+         "t": "        rim_radius = max(config.rim_radius, required_radius)"
+        },
+        {
+         "n": 497,
+         "t": "    inner_rim_radius = ("
+        },
+        {
+         "n": 498,
+         "t": "        rim_radius * 0.74"
+        },
+        {
+         "n": 499,
+         "t": "        if config.inner_rim_radius is None"
         }
        ],
        "highlight": [
@@ -4406,8 +6814,8 @@
       },
       {
        "start": 258,
-       "end": 270,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L258-L270",
+       "end": 499,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/ferris_wheel.py#L258-L499",
        "lines": [
         {
          "n": 258,
@@ -4460,6 +6868,90 @@
         {
          "n": 270,
          "t": "    rim_radius: float | None = None"
+        },
+        {
+         "n": 271,
+         "t": "    inner_rim_radius: float | None = None"
+        },
+        {
+         "n": 272,
+         "t": "    wheel_half_width: float = DEFAULT_WHEEL_HALF_WIDTH"
+        },
+        {
+         "n": 273,
+         "t": "    axle_z: float | None = None"
+        },
+        {
+         "n": 274,
+         "t": "    boarding_bridge_enabled: bool = False"
+        },
+        {
+         "n": 275,
+         "t": "    loading_plinth_enabled: bool = False"
+        },
+        {
+         "n": 276,
+         "t": "    operator_booth_enabled: bool = False"
+        },
+        {
+         "n": 277,
+         "t": "    drive_house_enabled: bool = False"
+        },
+        {
+         "n": 278,
+         "t": "    service_deck_enabled: bool = False"
+        },
+        {
+         "n": 279,
+         "t": "    frame_palette: FramePaletteName = \"painted_white\""
+        },
+        {
+         "n": 280,
+         "t": "    cabin_palette: CabinPaletteName = \"cream_and_white\""
+        },
+        {
+         "n": 281,
+         "t": "    glass_tint: GlassTintName = \"smoky_blue\""
+        },
+        {
+         "n": 282,
+         "t": "    gondola_palette: GondolaPaletteName = \"none\""
+        },
+        {
+         "n": 283,
+         "t": "    name: str = \"reference_ferris_wheel\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 493,
+         "t": "    if config.rim_radius is None:"
+        },
+        {
+         "n": 494,
+         "t": "        rim_radius = max(SCALE_MODE_BASE_RIM_RADIUS[config.scale_mode], required_radius)"
+        },
+        {
+         "n": 495,
+         "t": "    else:"
+        },
+        {
+         "n": 496,
+         "t": "        rim_radius = max(config.rim_radius, required_radius)"
+        },
+        {
+         "n": 497,
+         "t": "    inner_rim_radius = ("
+        },
+        {
+         "n": 498,
+         "t": "        rim_radius * 0.74"
+        },
+        {
+         "n": 499,
+         "t": "        if config.inner_rim_radius is None"
         }
        ],
        "highlight": [
@@ -5192,13 +7684,37 @@
      "commit": "8dca3a5e329f6a81d5d4c492174eb10152200316",
      "levels": [
       {
-       "start": 901,
-       "end": 1031,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L901-L1031",
+       "start": 896,
+       "end": 1032,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L896-L1032",
        "lines": [
+        {
+         "n": 896,
+         "t": "def _emit_seat_body(seat, r, metal, dark, seat_mat, accent, body_z) -> None:"
+        },
+        {
+         "n": 897,
+         "t": "    module = r.seat_type_module"
+        },
+        {
+         "n": 898,
+         "t": "    # Continuous floor pan: every body variant builds on this so all visuals"
+        },
+        {
+         "n": 899,
+         "t": "    # form one connected island. Top face at body_z + 0.04 = the hanger landing."
+        },
+        {
+         "n": 900,
+         "t": "    pan_top = body_z + 0.04"
+        },
         {
          "n": 901,
          "t": "    if module == \"flat_platform_seat\":"
+        },
+        {
+         "n": 902,
+         "t": "        seat.visual("
         },
         {
          "n": null,
@@ -5227,6 +7743,10 @@
         {
          "n": 1031,
          "t": "        # Floor pan + deep CadQuery shell sitting on it + lap bar."
+        },
+        {
+         "n": 1032,
+         "t": "        seat.visual("
         }
        ],
        "highlight": [
@@ -5234,13 +7754,37 @@
        ]
       },
       {
-       "start": 901,
-       "end": 1031,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L901-L1031",
+       "start": 896,
+       "end": 1032,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L896-L1032",
        "lines": [
+        {
+         "n": 896,
+         "t": "def _emit_seat_body(seat, r, metal, dark, seat_mat, accent, body_z) -> None:"
+        },
+        {
+         "n": 897,
+         "t": "    module = r.seat_type_module"
+        },
+        {
+         "n": 898,
+         "t": "    # Continuous floor pan: every body variant builds on this so all visuals"
+        },
+        {
+         "n": 899,
+         "t": "    # form one connected island. Top face at body_z + 0.04 = the hanger landing."
+        },
+        {
+         "n": 900,
+         "t": "    pan_top = body_z + 0.04"
+        },
         {
          "n": 901,
          "t": "    if module == \"flat_platform_seat\":"
+        },
+        {
+         "n": 902,
+         "t": "        seat.visual("
         },
         {
          "n": null,
@@ -5269,6 +7813,10 @@
         {
          "n": 1031,
          "t": "        # Floor pan + deep CadQuery shell sitting on it + lap bar."
+        },
+        {
+         "n": 1032,
+         "t": "        seat.visual("
         }
        ],
        "highlight": [
@@ -5276,13 +7824,37 @@
        ]
       },
       {
-       "start": 901,
-       "end": 1031,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L901-L1031",
+       "start": 896,
+       "end": 1032,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L896-L1032",
        "lines": [
+        {
+         "n": 896,
+         "t": "def _emit_seat_body(seat, r, metal, dark, seat_mat, accent, body_z) -> None:"
+        },
+        {
+         "n": 897,
+         "t": "    module = r.seat_type_module"
+        },
+        {
+         "n": 898,
+         "t": "    # Continuous floor pan: every body variant builds on this so all visuals"
+        },
+        {
+         "n": 899,
+         "t": "    # form one connected island. Top face at body_z + 0.04 = the hanger landing."
+        },
+        {
+         "n": 900,
+         "t": "    pan_top = body_z + 0.04"
+        },
         {
          "n": 901,
          "t": "    if module == \"flat_platform_seat\":"
+        },
+        {
+         "n": 902,
+         "t": "        seat.visual("
         },
         {
          "n": null,
@@ -5311,6 +7883,10 @@
         {
          "n": 1031,
          "t": "        # Floor pan + deep CadQuery shell sitting on it + lap bar."
+        },
+        {
+         "n": 1032,
+         "t": "        seat.visual("
         }
        ],
        "highlight": [
@@ -5326,8 +7902,8 @@
      "levels": [
       {
        "start": 165,
-       "end": 172,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L165-L172",
+       "end": 604,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L165-L604",
        "lines": [
         {
          "n": 165,
@@ -5360,6 +7936,50 @@
         {
          "n": 172,
          "t": "    seat_radius_scale: float = 1.0"
+        },
+        {
+         "n": 173,
+         "t": "    column_height_scale: float = 1.0"
+        },
+        {
+         "n": 174,
+         "t": "    arm_thickness_scale: float = 1.0"
+        },
+        {
+         "n": 175,
+         "t": "    swing_limit_rad: float = 0.524"
+        },
+        {
+         "n": 176,
+         "t": "    name: str = \"playground_chair_swing_carousel\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 599,
+         "t": "    )"
+        },
+        {
+         "n": 600,
+         "t": ""
+        },
+        {
+         "n": 601,
+         "t": "    angles = _seat_angles(r.seat_count)"
+        },
+        {
+         "n": 602,
+         "t": "    module = r.arm_structure_module"
+        },
+        {
+         "n": 603,
+         "t": "    R = r.seat_radius"
+        },
+        {
+         "n": 604,
+         "t": "    deck_z = 0.0"
         }
        ],
        "highlight": [
@@ -5368,8 +7988,8 @@
       },
       {
        "start": 165,
-       "end": 172,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L165-L172",
+       "end": 604,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L165-L604",
        "lines": [
         {
          "n": 165,
@@ -5402,6 +8022,50 @@
         {
          "n": 172,
          "t": "    seat_radius_scale: float = 1.0"
+        },
+        {
+         "n": 173,
+         "t": "    column_height_scale: float = 1.0"
+        },
+        {
+         "n": 174,
+         "t": "    arm_thickness_scale: float = 1.0"
+        },
+        {
+         "n": 175,
+         "t": "    swing_limit_rad: float = 0.524"
+        },
+        {
+         "n": 176,
+         "t": "    name: str = \"playground_chair_swing_carousel\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 599,
+         "t": "    )"
+        },
+        {
+         "n": 600,
+         "t": ""
+        },
+        {
+         "n": 601,
+         "t": "    angles = _seat_angles(r.seat_count)"
+        },
+        {
+         "n": 602,
+         "t": "    module = r.arm_structure_module"
+        },
+        {
+         "n": 603,
+         "t": "    R = r.seat_radius"
+        },
+        {
+         "n": 604,
+         "t": "    deck_z = 0.0"
         }
        ],
        "highlight": [
@@ -5410,8 +8074,8 @@
       },
       {
        "start": 165,
-       "end": 172,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L165-L172",
+       "end": 604,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L165-L604",
        "lines": [
         {
          "n": 165,
@@ -5444,6 +8108,50 @@
         {
          "n": 172,
          "t": "    seat_radius_scale: float = 1.0"
+        },
+        {
+         "n": 173,
+         "t": "    column_height_scale: float = 1.0"
+        },
+        {
+         "n": 174,
+         "t": "    arm_thickness_scale: float = 1.0"
+        },
+        {
+         "n": 175,
+         "t": "    swing_limit_rad: float = 0.524"
+        },
+        {
+         "n": 176,
+         "t": "    name: str = \"playground_chair_swing_carousel\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 599,
+         "t": "    )"
+        },
+        {
+         "n": 600,
+         "t": ""
+        },
+        {
+         "n": 601,
+         "t": "    angles = _seat_angles(r.seat_count)"
+        },
+        {
+         "n": 602,
+         "t": "    module = r.arm_structure_module"
+        },
+        {
+         "n": 603,
+         "t": "    R = r.seat_radius"
+        },
+        {
+         "n": 604,
+         "t": "    deck_z = 0.0"
         }
        ],
        "highlight": [
@@ -5452,8 +8160,8 @@
       },
       {
        "start": 165,
-       "end": 172,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L165-L172",
+       "end": 604,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L165-L604",
        "lines": [
         {
          "n": 165,
@@ -5486,6 +8194,50 @@
         {
          "n": 172,
          "t": "    seat_radius_scale: float = 1.0"
+        },
+        {
+         "n": 173,
+         "t": "    column_height_scale: float = 1.0"
+        },
+        {
+         "n": 174,
+         "t": "    arm_thickness_scale: float = 1.0"
+        },
+        {
+         "n": 175,
+         "t": "    swing_limit_rad: float = 0.524"
+        },
+        {
+         "n": 176,
+         "t": "    name: str = \"playground_chair_swing_carousel\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 599,
+         "t": "    )"
+        },
+        {
+         "n": 600,
+         "t": ""
+        },
+        {
+         "n": 601,
+         "t": "    angles = _seat_angles(r.seat_count)"
+        },
+        {
+         "n": 602,
+         "t": "    module = r.arm_structure_module"
+        },
+        {
+         "n": 603,
+         "t": "    R = r.seat_radius"
+        },
+        {
+         "n": 604,
+         "t": "    deck_z = 0.0"
         }
        ],
        "highlight": [
@@ -5501,8 +8253,8 @@
      "levels": [
       {
        "start": 165,
-       "end": 172,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L165-L172",
+       "end": 257,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L165-L257",
        "lines": [
         {
          "n": 165,
@@ -5535,6 +8287,54 @@
         {
          "n": 172,
          "t": "    seat_radius_scale: float = 1.0"
+        },
+        {
+         "n": 173,
+         "t": "    column_height_scale: float = 1.0"
+        },
+        {
+         "n": 174,
+         "t": "    arm_thickness_scale: float = 1.0"
+        },
+        {
+         "n": 175,
+         "t": "    swing_limit_rad: float = 0.524"
+        },
+        {
+         "n": 176,
+         "t": "    name: str = \"playground_chair_swing_carousel\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 251,
+         "t": "    seat_count = int(_clamp(config.seat_count, 2, 8))"
+        },
+        {
+         "n": 252,
+         "t": ""
+        },
+        {
+         "n": 253,
+         "t": "    col_scale = _clamp(config.column_height_scale, 0.90, 1.20)"
+        },
+        {
+         "n": 254,
+         "t": "    rad_scale = _clamp(config.seat_radius_scale, 0.85, 1.20)"
+        },
+        {
+         "n": 255,
+         "t": "    arm_scale = _clamp(config.arm_thickness_scale, 0.80, 1.30)"
+        },
+        {
+         "n": 256,
+         "t": ""
+        },
+        {
+         "n": 257,
+         "t": "    # Normalised hub height across all base families (column_height_scale driven)."
         }
        ],
        "highlight": [
@@ -5543,8 +8343,8 @@
       },
       {
        "start": 165,
-       "end": 172,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L165-L172",
+       "end": 257,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L165-L257",
        "lines": [
         {
          "n": 165,
@@ -5577,6 +8377,54 @@
         {
          "n": 172,
          "t": "    seat_radius_scale: float = 1.0"
+        },
+        {
+         "n": 173,
+         "t": "    column_height_scale: float = 1.0"
+        },
+        {
+         "n": 174,
+         "t": "    arm_thickness_scale: float = 1.0"
+        },
+        {
+         "n": 175,
+         "t": "    swing_limit_rad: float = 0.524"
+        },
+        {
+         "n": 176,
+         "t": "    name: str = \"playground_chair_swing_carousel\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 251,
+         "t": "    seat_count = int(_clamp(config.seat_count, 2, 8))"
+        },
+        {
+         "n": 252,
+         "t": ""
+        },
+        {
+         "n": 253,
+         "t": "    col_scale = _clamp(config.column_height_scale, 0.90, 1.20)"
+        },
+        {
+         "n": 254,
+         "t": "    rad_scale = _clamp(config.seat_radius_scale, 0.85, 1.20)"
+        },
+        {
+         "n": 255,
+         "t": "    arm_scale = _clamp(config.arm_thickness_scale, 0.80, 1.30)"
+        },
+        {
+         "n": 256,
+         "t": ""
+        },
+        {
+         "n": 257,
+         "t": "    # Normalised hub height across all base families (column_height_scale driven)."
         }
        ],
        "highlight": [
@@ -5585,8 +8433,8 @@
       },
       {
        "start": 165,
-       "end": 172,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L165-L172",
+       "end": 257,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L165-L257",
        "lines": [
         {
          "n": 165,
@@ -5619,6 +8467,54 @@
         {
          "n": 172,
          "t": "    seat_radius_scale: float = 1.0"
+        },
+        {
+         "n": 173,
+         "t": "    column_height_scale: float = 1.0"
+        },
+        {
+         "n": 174,
+         "t": "    arm_thickness_scale: float = 1.0"
+        },
+        {
+         "n": 175,
+         "t": "    swing_limit_rad: float = 0.524"
+        },
+        {
+         "n": 176,
+         "t": "    name: str = \"playground_chair_swing_carousel\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 251,
+         "t": "    seat_count = int(_clamp(config.seat_count, 2, 8))"
+        },
+        {
+         "n": 252,
+         "t": ""
+        },
+        {
+         "n": 253,
+         "t": "    col_scale = _clamp(config.column_height_scale, 0.90, 1.20)"
+        },
+        {
+         "n": 254,
+         "t": "    rad_scale = _clamp(config.seat_radius_scale, 0.85, 1.20)"
+        },
+        {
+         "n": 255,
+         "t": "    arm_scale = _clamp(config.arm_thickness_scale, 0.80, 1.30)"
+        },
+        {
+         "n": 256,
+         "t": ""
+        },
+        {
+         "n": 257,
+         "t": "    # Normalised hub height across all base families (column_height_scale driven)."
         }
        ],
        "highlight": [
@@ -5627,8 +8523,8 @@
       },
       {
        "start": 165,
-       "end": 172,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L165-L172",
+       "end": 257,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Playground_playground_chair_swing_carousel.py#L165-L257",
        "lines": [
         {
          "n": 165,
@@ -5661,6 +8557,54 @@
         {
          "n": 172,
          "t": "    seat_radius_scale: float = 1.0"
+        },
+        {
+         "n": 173,
+         "t": "    column_height_scale: float = 1.0"
+        },
+        {
+         "n": 174,
+         "t": "    arm_thickness_scale: float = 1.0"
+        },
+        {
+         "n": 175,
+         "t": "    swing_limit_rad: float = 0.524"
+        },
+        {
+         "n": 176,
+         "t": "    name: str = \"playground_chair_swing_carousel\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 251,
+         "t": "    seat_count = int(_clamp(config.seat_count, 2, 8))"
+        },
+        {
+         "n": 252,
+         "t": ""
+        },
+        {
+         "n": 253,
+         "t": "    col_scale = _clamp(config.column_height_scale, 0.90, 1.20)"
+        },
+        {
+         "n": 254,
+         "t": "    rad_scale = _clamp(config.seat_radius_scale, 0.85, 1.20)"
+        },
+        {
+         "n": 255,
+         "t": "    arm_scale = _clamp(config.arm_thickness_scale, 0.80, 1.30)"
+        },
+        {
+         "n": 256,
+         "t": ""
+        },
+        {
+         "n": 257,
+         "t": "    # Normalised hub height across all base families (column_height_scale driven)."
         }
        ],
        "highlight": [
@@ -6574,8 +9518,8 @@
      "levels": [
       {
        "start": 1033,
-       "end": 1040,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L1033-L1040",
+       "end": 1049,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L1033-L1049",
        "lines": [
         {
          "n": 1033,
@@ -6608,6 +9552,42 @@
         {
          "n": 1040,
          "t": "    # side_panels_full_height: no separate leg visuals (panels reach the floor)"
+        },
+        {
+         "n": 1041,
+         "t": ""
+        },
+        {
+         "n": 1042,
+         "t": "    # ---- player rods (Slot A multiplicity): prismatic slide + continuous spin ----"
+        },
+        {
+         "n": 1043,
+         "t": "    for rod_spec in r.rods:"
+        },
+        {
+         "n": 1044,
+         "t": "        idx = rod_spec.idx"
+        },
+        {
+         "n": 1045,
+         "t": "        x = rod_spec.x"
+        },
+        {
+         "n": 1046,
+         "t": "        team = rod_spec.team"
+        },
+        {
+         "n": 1047,
+         "t": "        n_fig = rod_spec.n_fig"
+        },
+        {
+         "n": 1048,
+         "t": "        spacing = rod_spec.spacing"
+        },
+        {
+         "n": 1049,
+         "t": "        travel = rod_spec.travel"
         }
        ],
        "highlight": [
@@ -6616,8 +9596,8 @@
       },
       {
        "start": 1033,
-       "end": 1040,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L1033-L1040",
+       "end": 1049,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L1033-L1049",
        "lines": [
         {
          "n": 1033,
@@ -6650,6 +9630,42 @@
         {
          "n": 1040,
          "t": "    # side_panels_full_height: no separate leg visuals (panels reach the floor)"
+        },
+        {
+         "n": 1041,
+         "t": ""
+        },
+        {
+         "n": 1042,
+         "t": "    # ---- player rods (Slot A multiplicity): prismatic slide + continuous spin ----"
+        },
+        {
+         "n": 1043,
+         "t": "    for rod_spec in r.rods:"
+        },
+        {
+         "n": 1044,
+         "t": "        idx = rod_spec.idx"
+        },
+        {
+         "n": 1045,
+         "t": "        x = rod_spec.x"
+        },
+        {
+         "n": 1046,
+         "t": "        team = rod_spec.team"
+        },
+        {
+         "n": 1047,
+         "t": "        n_fig = rod_spec.n_fig"
+        },
+        {
+         "n": 1048,
+         "t": "        spacing = rod_spec.spacing"
+        },
+        {
+         "n": 1049,
+         "t": "        travel = rod_spec.travel"
         }
        ],
        "highlight": [
@@ -6658,8 +9674,8 @@
       },
       {
        "start": 1033,
-       "end": 1040,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L1033-L1040",
+       "end": 1049,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L1033-L1049",
        "lines": [
         {
          "n": 1033,
@@ -6692,6 +9708,42 @@
         {
          "n": 1040,
          "t": "    # side_panels_full_height: no separate leg visuals (panels reach the floor)"
+        },
+        {
+         "n": 1041,
+         "t": ""
+        },
+        {
+         "n": 1042,
+         "t": "    # ---- player rods (Slot A multiplicity): prismatic slide + continuous spin ----"
+        },
+        {
+         "n": 1043,
+         "t": "    for rod_spec in r.rods:"
+        },
+        {
+         "n": 1044,
+         "t": "        idx = rod_spec.idx"
+        },
+        {
+         "n": 1045,
+         "t": "        x = rod_spec.x"
+        },
+        {
+         "n": 1046,
+         "t": "        team = rod_spec.team"
+        },
+        {
+         "n": 1047,
+         "t": "        n_fig = rod_spec.n_fig"
+        },
+        {
+         "n": 1048,
+         "t": "        spacing = rod_spec.spacing"
+        },
+        {
+         "n": 1049,
+         "t": "        travel = rod_spec.travel"
         }
        ],
        "highlight": [
@@ -6700,8 +9752,8 @@
       },
       {
        "start": 1033,
-       "end": 1040,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L1033-L1040",
+       "end": 1049,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L1033-L1049",
        "lines": [
         {
          "n": 1033,
@@ -6734,6 +9786,42 @@
         {
          "n": 1040,
          "t": "    # side_panels_full_height: no separate leg visuals (panels reach the floor)"
+        },
+        {
+         "n": 1041,
+         "t": ""
+        },
+        {
+         "n": 1042,
+         "t": "    # ---- player rods (Slot A multiplicity): prismatic slide + continuous spin ----"
+        },
+        {
+         "n": 1043,
+         "t": "    for rod_spec in r.rods:"
+        },
+        {
+         "n": 1044,
+         "t": "        idx = rod_spec.idx"
+        },
+        {
+         "n": 1045,
+         "t": "        x = rod_spec.x"
+        },
+        {
+         "n": 1046,
+         "t": "        team = rod_spec.team"
+        },
+        {
+         "n": 1047,
+         "t": "        n_fig = rod_spec.n_fig"
+        },
+        {
+         "n": 1048,
+         "t": "        spacing = rod_spec.spacing"
+        },
+        {
+         "n": 1049,
+         "t": "        travel = rod_spec.travel"
         }
        ],
        "highlight": [
@@ -6749,8 +9837,8 @@
      "levels": [
       {
        "start": 380,
-       "end": 389,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L380-L389",
+       "end": 1049,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L380-L1049",
        "lines": [
         {
          "n": 380,
@@ -6791,6 +9879,58 @@
         {
          "n": 389,
          "t": "    cabinet_length_scale: float = 1.0"
+        },
+        {
+         "n": 390,
+         "t": "    leg_splay_scale: float = 1.0"
+        },
+        {
+         "n": 391,
+         "t": "    grip_radius_scale: float = 1.0"
+        },
+        {
+         "n": 392,
+         "t": "    slide_travel_scale: float = 1.0"
+        },
+        {
+         "n": 393,
+         "t": "    name: str = \"foosball_table\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 1042,
+         "t": "    # ---- player rods (Slot A multiplicity): prismatic slide + continuous spin ----"
+        },
+        {
+         "n": 1043,
+         "t": "    for rod_spec in r.rods:"
+        },
+        {
+         "n": 1044,
+         "t": "        idx = rod_spec.idx"
+        },
+        {
+         "n": 1045,
+         "t": "        x = rod_spec.x"
+        },
+        {
+         "n": 1046,
+         "t": "        team = rod_spec.team"
+        },
+        {
+         "n": 1047,
+         "t": "        n_fig = rod_spec.n_fig"
+        },
+        {
+         "n": 1048,
+         "t": "        spacing = rod_spec.spacing"
+        },
+        {
+         "n": 1049,
+         "t": "        travel = rod_spec.travel"
         }
        ],
        "highlight": [
@@ -6799,8 +9939,8 @@
       },
       {
        "start": 380,
-       "end": 389,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L380-L389",
+       "end": 1049,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L380-L1049",
        "lines": [
         {
          "n": 380,
@@ -6841,6 +9981,58 @@
         {
          "n": 389,
          "t": "    cabinet_length_scale: float = 1.0"
+        },
+        {
+         "n": 390,
+         "t": "    leg_splay_scale: float = 1.0"
+        },
+        {
+         "n": 391,
+         "t": "    grip_radius_scale: float = 1.0"
+        },
+        {
+         "n": 392,
+         "t": "    slide_travel_scale: float = 1.0"
+        },
+        {
+         "n": 393,
+         "t": "    name: str = \"foosball_table\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 1042,
+         "t": "    # ---- player rods (Slot A multiplicity): prismatic slide + continuous spin ----"
+        },
+        {
+         "n": 1043,
+         "t": "    for rod_spec in r.rods:"
+        },
+        {
+         "n": 1044,
+         "t": "        idx = rod_spec.idx"
+        },
+        {
+         "n": 1045,
+         "t": "        x = rod_spec.x"
+        },
+        {
+         "n": 1046,
+         "t": "        team = rod_spec.team"
+        },
+        {
+         "n": 1047,
+         "t": "        n_fig = rod_spec.n_fig"
+        },
+        {
+         "n": 1048,
+         "t": "        spacing = rod_spec.spacing"
+        },
+        {
+         "n": 1049,
+         "t": "        travel = rod_spec.travel"
         }
        ],
        "highlight": [
@@ -6849,8 +10041,8 @@
       },
       {
        "start": 380,
-       "end": 389,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L380-L389",
+       "end": 1049,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L380-L1049",
        "lines": [
         {
          "n": 380,
@@ -6891,6 +10083,58 @@
         {
          "n": 389,
          "t": "    cabinet_length_scale: float = 1.0"
+        },
+        {
+         "n": 390,
+         "t": "    leg_splay_scale: float = 1.0"
+        },
+        {
+         "n": 391,
+         "t": "    grip_radius_scale: float = 1.0"
+        },
+        {
+         "n": 392,
+         "t": "    slide_travel_scale: float = 1.0"
+        },
+        {
+         "n": 393,
+         "t": "    name: str = \"foosball_table\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 1042,
+         "t": "    # ---- player rods (Slot A multiplicity): prismatic slide + continuous spin ----"
+        },
+        {
+         "n": 1043,
+         "t": "    for rod_spec in r.rods:"
+        },
+        {
+         "n": 1044,
+         "t": "        idx = rod_spec.idx"
+        },
+        {
+         "n": 1045,
+         "t": "        x = rod_spec.x"
+        },
+        {
+         "n": 1046,
+         "t": "        team = rod_spec.team"
+        },
+        {
+         "n": 1047,
+         "t": "        n_fig = rod_spec.n_fig"
+        },
+        {
+         "n": 1048,
+         "t": "        spacing = rod_spec.spacing"
+        },
+        {
+         "n": 1049,
+         "t": "        travel = rod_spec.travel"
         }
        ],
        "highlight": [
@@ -6899,8 +10143,8 @@
       },
       {
        "start": 380,
-       "end": 389,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L380-L389",
+       "end": 1049,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L380-L1049",
        "lines": [
         {
          "n": 380,
@@ -6941,6 +10185,58 @@
         {
          "n": 389,
          "t": "    cabinet_length_scale: float = 1.0"
+        },
+        {
+         "n": 390,
+         "t": "    leg_splay_scale: float = 1.0"
+        },
+        {
+         "n": 391,
+         "t": "    grip_radius_scale: float = 1.0"
+        },
+        {
+         "n": 392,
+         "t": "    slide_travel_scale: float = 1.0"
+        },
+        {
+         "n": 393,
+         "t": "    name: str = \"foosball_table\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 1042,
+         "t": "    # ---- player rods (Slot A multiplicity): prismatic slide + continuous spin ----"
+        },
+        {
+         "n": 1043,
+         "t": "    for rod_spec in r.rods:"
+        },
+        {
+         "n": 1044,
+         "t": "        idx = rod_spec.idx"
+        },
+        {
+         "n": 1045,
+         "t": "        x = rod_spec.x"
+        },
+        {
+         "n": 1046,
+         "t": "        team = rod_spec.team"
+        },
+        {
+         "n": 1047,
+         "t": "        n_fig = rod_spec.n_fig"
+        },
+        {
+         "n": 1048,
+         "t": "        spacing = rod_spec.spacing"
+        },
+        {
+         "n": 1049,
+         "t": "        travel = rod_spec.travel"
         }
        ],
        "highlight": [
@@ -6956,8 +10252,8 @@
      "levels": [
       {
        "start": 380,
-       "end": 389,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L380-L389",
+       "end": 456,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L380-L456",
        "lines": [
         {
          "n": 380,
@@ -6998,6 +10294,54 @@
         {
          "n": 389,
          "t": "    cabinet_length_scale: float = 1.0"
+        },
+        {
+         "n": 390,
+         "t": "    leg_splay_scale: float = 1.0"
+        },
+        {
+         "n": 391,
+         "t": "    grip_radius_scale: float = 1.0"
+        },
+        {
+         "n": 392,
+         "t": "    slide_travel_scale: float = 1.0"
+        },
+        {
+         "n": 393,
+         "t": "    name: str = \"foosball_table\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 450,
+         "t": "        field_layout = requested_layout if requested_layout in legal_layouts else default_layout"
+        },
+        {
+         "n": 451,
+         "t": "    figures_per_side = (GOALIE_FIGURES_PER_ROD,) + field_layout"
+        },
+        {
+         "n": 452,
+         "t": ""
+        },
+        {
+         "n": 453,
+         "t": "    len_scale = _clamp(cfg.cabinet_length_scale, 0.92, 1.10)"
+        },
+        {
+         "n": 454,
+         "t": "    splay_scale = _clamp(cfg.leg_splay_scale, 0.70, 1.30)"
+        },
+        {
+         "n": 455,
+         "t": "    grip_r_scale = _clamp(cfg.grip_radius_scale, 0.85, 1.15)"
+        },
+        {
+         "n": 456,
+         "t": "    travel_scale = _clamp(cfg.slide_travel_scale, 0.85, 1.10)"
         }
        ],
        "highlight": [
@@ -7006,8 +10350,8 @@
       },
       {
        "start": 380,
-       "end": 389,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L380-L389",
+       "end": 456,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L380-L456",
        "lines": [
         {
          "n": 380,
@@ -7048,6 +10392,54 @@
         {
          "n": 389,
          "t": "    cabinet_length_scale: float = 1.0"
+        },
+        {
+         "n": 390,
+         "t": "    leg_splay_scale: float = 1.0"
+        },
+        {
+         "n": 391,
+         "t": "    grip_radius_scale: float = 1.0"
+        },
+        {
+         "n": 392,
+         "t": "    slide_travel_scale: float = 1.0"
+        },
+        {
+         "n": 393,
+         "t": "    name: str = \"foosball_table\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 450,
+         "t": "        field_layout = requested_layout if requested_layout in legal_layouts else default_layout"
+        },
+        {
+         "n": 451,
+         "t": "    figures_per_side = (GOALIE_FIGURES_PER_ROD,) + field_layout"
+        },
+        {
+         "n": 452,
+         "t": ""
+        },
+        {
+         "n": 453,
+         "t": "    len_scale = _clamp(cfg.cabinet_length_scale, 0.92, 1.10)"
+        },
+        {
+         "n": 454,
+         "t": "    splay_scale = _clamp(cfg.leg_splay_scale, 0.70, 1.30)"
+        },
+        {
+         "n": 455,
+         "t": "    grip_r_scale = _clamp(cfg.grip_radius_scale, 0.85, 1.15)"
+        },
+        {
+         "n": 456,
+         "t": "    travel_scale = _clamp(cfg.slide_travel_scale, 0.85, 1.10)"
         }
        ],
        "highlight": [
@@ -7056,8 +10448,8 @@
       },
       {
        "start": 380,
-       "end": 389,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L380-L389",
+       "end": 456,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L380-L456",
        "lines": [
         {
          "n": 380,
@@ -7098,6 +10490,54 @@
         {
          "n": 389,
          "t": "    cabinet_length_scale: float = 1.0"
+        },
+        {
+         "n": 390,
+         "t": "    leg_splay_scale: float = 1.0"
+        },
+        {
+         "n": 391,
+         "t": "    grip_radius_scale: float = 1.0"
+        },
+        {
+         "n": 392,
+         "t": "    slide_travel_scale: float = 1.0"
+        },
+        {
+         "n": 393,
+         "t": "    name: str = \"foosball_table\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 450,
+         "t": "        field_layout = requested_layout if requested_layout in legal_layouts else default_layout"
+        },
+        {
+         "n": 451,
+         "t": "    figures_per_side = (GOALIE_FIGURES_PER_ROD,) + field_layout"
+        },
+        {
+         "n": 452,
+         "t": ""
+        },
+        {
+         "n": 453,
+         "t": "    len_scale = _clamp(cfg.cabinet_length_scale, 0.92, 1.10)"
+        },
+        {
+         "n": 454,
+         "t": "    splay_scale = _clamp(cfg.leg_splay_scale, 0.70, 1.30)"
+        },
+        {
+         "n": 455,
+         "t": "    grip_r_scale = _clamp(cfg.grip_radius_scale, 0.85, 1.15)"
+        },
+        {
+         "n": 456,
+         "t": "    travel_scale = _clamp(cfg.slide_travel_scale, 0.85, 1.10)"
         }
        ],
        "highlight": [
@@ -7106,8 +10546,8 @@
       },
       {
        "start": 380,
-       "end": 389,
-       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L380-L389",
+       "end": 456,
+       "url": "https://github.com/RoboFlywheel-com/RoboFlywheel-Articulation/blob/8dca3a5e329f6a81d5d4c492174eb10152200316/specific_editing/generators/source/Sports_Table_football.py#L380-L456",
        "lines": [
         {
          "n": 380,
@@ -7148,6 +10588,54 @@
         {
          "n": 389,
          "t": "    cabinet_length_scale: float = 1.0"
+        },
+        {
+         "n": 390,
+         "t": "    leg_splay_scale: float = 1.0"
+        },
+        {
+         "n": 391,
+         "t": "    grip_radius_scale: float = 1.0"
+        },
+        {
+         "n": 392,
+         "t": "    slide_travel_scale: float = 1.0"
+        },
+        {
+         "n": 393,
+         "t": "    name: str = \"foosball_table\""
+        },
+        {
+         "n": null,
+         "t": "⋯"
+        },
+        {
+         "n": 450,
+         "t": "        field_layout = requested_layout if requested_layout in legal_layouts else default_layout"
+        },
+        {
+         "n": 451,
+         "t": "    figures_per_side = (GOALIE_FIGURES_PER_ROD,) + field_layout"
+        },
+        {
+         "n": 452,
+         "t": ""
+        },
+        {
+         "n": 453,
+         "t": "    len_scale = _clamp(cfg.cabinet_length_scale, 0.92, 1.10)"
+        },
+        {
+         "n": 454,
+         "t": "    splay_scale = _clamp(cfg.leg_splay_scale, 0.70, 1.30)"
+        },
+        {
+         "n": 455,
+         "t": "    grip_r_scale = _clamp(cfg.grip_radius_scale, 0.85, 1.15)"
+        },
+        {
+         "n": 456,
+         "t": "    travel_scale = _clamp(cfg.slide_travel_scale, 0.85, 1.10)"
         }
        ],
        "highlight": [
